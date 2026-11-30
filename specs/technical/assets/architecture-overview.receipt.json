@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\architecture-overview.v2.architecture.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\architecture-overview.html",
+  "specification": {
+    "sha256": "448c85d37b987139c8a922de2097d2278d6af033deb57cceee83b0a2a553d5e3",
+    "bytes": 7686
+  },
+  "artifact": {
+    "sha256": "45ea859415da243c3025b3fead1384b104d5399ceb6e20482cdc70072023c9aa",
+    "bytes": 817101
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  },
+  "diagram_type": "architecture",
+  "svg": {
+    "path": "architecture-overview.svg",
+    "sha256": "8175246a4b013f08df8fac57f1c8ecc3163b8d1ee91829aec9075794368afb3b",
+    "bytes": 159827,
+    "exporter": "Archify.exportMenu.run(svg)",
+    "canonicalStateClean": true
+  },
+  "geometry": {
+    "properCrossings": 0,
+    "ambiguousCorridors": 0,
+    "labelRouteClearanceIssues": 0
+  },
+  "browser_evidence": "passed",
+  "browser_receipt": "architecture-overview.visual-check.json",
+  "visual_review": "passed",
+  "visual_review_scope": {
+    "html": [
+      "1440x900 light",
+      "1440x900 dark",
+      "2048x1320 light",
+      "2048x1320 dark"
+    ],
+    "standalone_svg": "1440x900 Chrome render"
+  },
+  "correction_rounds": 1,
+  "limitations": [
+    "文档图形验证，不是系统实现、部署或PoC结果",
+    "阈值和性能指标继续待定"
+  ]
+}

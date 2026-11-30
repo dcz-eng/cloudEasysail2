@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-container-high":"#262a35","on-secondary-container":"#00424e","on-primary-fixed":"#001b3f","primary-container":"#438fff","surface-container-low":"#171b26","surface-dim":"#0f131d","on-background":"#dfe2f1","outline-variant":"#414754","inverse-on-surface":"#2c303b","error-container":"#93000a","surface-tint":"#abc7ff","on-primary":"#002f65","background":"#0f131d","surface-container-lowest":"#0a0e18","on-surface":"#dfe2f1","on-tertiary":"#003824","on-surface-variant":"#c1c6d7","secondary-fixed":"#acedff","primary":"#abc7ff","on-tertiary-fixed-variant":"#005236","on-primary-container":"#002959","inverse-surface":"#dfe2f1","surface":"#0f131d","surface-container-highest":"#313540","on-error":"#690005","on-secondary-fixed":"#001f26","surface-variant":"#313540","secondary-fixed-dim":"#4cd7f6","primary-fixed-dim":"#abc7ff","secondary":"#4cd7f6","tertiary":"#4edea3","on-tertiary-container":"#00311f","on-error-container":"#ffdad6","outline":"#8b91a0","error":"#ffb4ab","on-tertiary-fixed":"#002113","primary-fixed":"#d7e3ff","inverse-primary":"#005cbb","on-secondary-fixed-variant":"#004e5c","secondary-container":"#03b5d3","tertiary-fixed-dim":"#4edea3","tertiary-container":"#00a572","tertiary-fixed":"#6ffbbe","surface-container":"#1c1f2a","on-primary-fixed-variant":"#00458f","surface-bright":"#353944","on-secondary":"#003640"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xl":"1.5rem","space-xs":"0.25rem","gutter":"0.75rem","gutter-desktop":"1rem","space-lg":"1rem","space-md":"0.75rem","margin-desktop":"1.5rem","margin":"1rem","space-sm":"0.5rem"},"fontFamily":{"title-md":["Geist"],"body-md":["Geist"],"headline-sm":["Space Grotesk"],"data-mono-md":["JetBrains Mono"],"body-lg":["Geist"],"headline-lg":["Space Grotesk"],"data-mono-lg":["JetBrains Mono"],"body-sm":["Geist"],"data-mono-sm":["JetBrains Mono"],"display-lg":["Space Grotesk"],"headline-md":["Space Grotesk"],"label-caps":["JetBrains Mono"]},"fontSize":{"title-md":["15px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"body-md":["13px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"data-mono-md":["13px",{"lineHeight":"16px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-lg":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"data-mono-lg":["16px",{"lineHeight":"20px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"400"}],"data-mono-sm":["11px",{"lineHeight":"14px","letterSpacing":"0em","fontWeight":"500"}],"display-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"label-caps":["10px",{"lineHeight":"12px","letterSpacing":"0.08em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-60 bg-surface-container-low z-50 flex flex-col py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="px-space-lg mb-space-xl flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary-container text-[20px]">directions_boat</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface tracking-tight leading-tight">无人船远程管理系统</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">AeroMarine Hub</span></div></div><nav class="flex-1 px-space-sm flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="overview" href="#"><span class="material-symbols-outlined mr-space-sm text-[18px]">dashboard</span><span>多项目总览</span></a><a aria-current="page" class="flex items-center px-space-md py-space-sm rounded-lg transition-all bg-primary-container text-on-primary-container font-semibold" data-path="map" href="#"><span class="material-symbols-outlined mr-space-sm text-[18px]">map</span><span>地图与作业监控</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="alerts" href="#"><span class="flex items-center"><span class="material-symbols-outlined mr-space-sm text-[18px]">warning</span><span>告警中心</span></span><span class="px-1.5 py-0.5 rounded-full bg-error text-on-error font-data-mono-sm text-data-mono-sm">3</span></a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="history" href="#"><span class="material-symbols-outlined mr-space-sm text-[18px]">history</span><span>历史查询</span></a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="management" href="#"><span class="material-symbols-outlined mr-space-sm text-[18px]">settings</span><span>项目与船舶管理</span></a></nav></aside><div class="pl-60 min-h-screen flex flex-col"><header class="fixed top-0 left-60 right-0 h-14 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">DISPATCH COMMAND</span></div><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high text-tertiary font-body-sm text-body-sm"><span class="w-2 h-2 rounded-full bg-tertiary"></span><span>实时数据已连接</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">管理员·全部项目可见</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-14 flex-1 bg-surface w-full"><div class="flex flex-col w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop p-margin-desktop w-full items-stretch">
+<section class="lg:col-span-3 bg-surface-container-low rounded-xl p-space-lg flex flex-col gap-space-md shadow-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-1.5 h-4 rounded-full bg-secondary"></span>
+<h2 class="font-title-md text-title-md text-on-surface">船舶与项目筛选（3 艘）</h2>
+</div>
+<span class="font-label-caps text-label-caps text-secondary uppercase">FLEET</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="relative flex items-center bg-surface-container-lowest rounded-lg px-space-md py-space-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] mr-space-sm">search</span>
+<input class="w-full bg-transparent text-on-surface placeholder:text-on-surface-variant/60 font-body-sm text-body-sm focus:outline-none" placeholder="搜索船名或编号..." type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="relative bg-surface-container rounded-lg px-space-sm py-space-xs flex items-center justify-between cursor-pointer hover:bg-surface-container-high transition-colors">
+<span class="font-body-sm text-body-sm text-on-surface truncate">东海航道测绘项目</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] shrink-0">expand_more</span>
+</div>
+<div class="relative bg-surface-container rounded-lg px-space-sm py-space-xs flex items-center justify-between cursor-pointer hover:bg-surface-container-high transition-colors">
+<span class="font-body-sm text-body-sm text-on-surface truncate">全部状态</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] shrink-0">expand_more</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm flex-1" id="vessel-list">
+<div class="vessel-card relative bg-surface-container-high rounded-lg p-space-md cursor-pointer transition-all shadow-sm overflow-hidden" data-vessel="USV-0101">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary-container"></div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-primary text-[18px]">directions_boat</span>
+<span class="font-title-md text-title-md text-on-surface truncate">海巡测绘-01</span>
+</div>
+<span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-body-sm text-body-sm shrink-0">设备异常</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mb-space-sm">东海航道测绘项目 · USV-0101</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-body-sm text-body-sm text-tertiary">在线</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">10:24:05</span>
+</div>
+</div>
+<div class="vessel-card relative bg-surface-container hover:bg-surface-container-high rounded-lg p-space-md cursor-pointer transition-all overflow-hidden" data-vessel="USV-0104">
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">directions_boat</span>
+<span class="font-title-md text-title-md text-on-surface truncate">东海探测-04</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mb-space-sm">东海航道测绘项目 · USV-0104</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-body-sm text-body-sm text-tertiary">在线</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">10:24:04</span>
+</div>
+</div>
+<div class="vessel-card relative bg-surface-container hover:bg-surface-container-high rounded-lg p-space-md cursor-pointer transition-all overflow-hidden" data-vessel="USV-0109">
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">directions_boat</span>
+<span class="font-title-md text-title-md text-on-surface truncate">航道先锋-09</span>
+</div>
+<span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-body-sm text-body-sm shrink-0">定位异常</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mb-space-sm">东海航道测绘项目 · USV-0109</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-body-sm text-body-sm text-secondary">遥控器转报</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">10:23:50</span>
+</div>
+</div>
+</div>
+</section>
+<section class="lg:col-span-6 bg-surface-container-low rounded-xl p-space-lg flex flex-col gap-space-md shadow-md">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">radar</span>
+<span class="font-title-md text-title-md text-on-surface">东海航道测绘项目 · 共 3 艘</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-md">
+<div class="flex items-center gap-space-md font-body-sm text-body-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5">
+<span class="w-4 h-0.5 bg-secondary inline-block"></span>
+<span>计划航线</span>
+</span>
+<span class="flex items-center gap-1.5">
+<span class="w-4 h-0.5 bg-tertiary inline-block"></span>
+<span>实际轨迹</span>
+</span>
+<span class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container inline-block"></span>
+<span>当前船位</span>
+</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-1.5 rounded-lg bg-primary-container text-on-primary-container font-body-sm text-body-sm font-semibold hover:bg-primary transition-colors flex items-center gap-1" id="btn-locate" type="button">
+<span class="material-symbols-outlined text-[15px]">my_location</span>
+<span>定位选中船舶</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-high text-on-surface font-body-sm text-body-sm hover:bg-surface-container-highest transition-colors flex items-center gap-1" id="btn-follow" type="button">
+<span class="material-symbols-outlined text-[15px]">center_focus_strong</span>
+<span>跟随视角</span>
+</button>
+</div>
+</div>
+</div>
+<div class="relative flex-1 min-h-[460px] bg-surface-container-lowest rounded-xl overflow-hidden shadow-inner">
+<svg class="w-full h-full object-cover" preserveaspectratio="xMidYMid slice" viewbox="0 0 800 520">
+<defs>
+<pattern height="80" id="nautical-grid" patternunits="userSpaceOnUse" width="80">
+<path d="M 80 0 L 0 0 0 80" fill="none" stroke="rgba(171, 199, 255, 0.06)" stroke-width="1"></path>
+</pattern>
+<radialgradient cx="50%" cy="50%" id="vessel-glow" r="50%">
+<stop offset="0%" stop-color="rgba(67, 143, 255, 0.45)"></stop>
+<stop offset="100%" stop-color="rgba(67, 143, 255, 0)"></stop>
+</radialgradient>
+</defs>
+<rect fill="#0a0e18" height="520" width="800"></rect>
+<rect fill="url(#nautical-grid)" height="520" width="800"></rect>
+<path d="M 0 110 Q 180 95, 340 135 T 800 120" fill="none" stroke="rgba(76, 215, 246, 0.08)" stroke-width="1"></path>
+<path d="M 0 230 Q 220 260, 460 215 T 800 245" fill="none" stroke="rgba(76, 215, 246, 0.08)" stroke-width="1"></path>
+<path d="M 0 380 Q 260 350, 520 400 T 800 370" fill="none" stroke="rgba(76, 215, 246, 0.08)" stroke-width="1"></path>
+<path d="M 40 420 L 95 390 L 145 415 L 130 475 L 55 485 Z" fill="#171b26" stroke="rgba(139, 145, 160, 0.25)" stroke-width="1"></path>
+<path d="M 650 65 L 725 45 L 765 95 L 710 135 L 645 105 Z" fill="#171b26" stroke="rgba(139, 145, 160, 0.25)" stroke-width="1"></path>
+<path d="M 140 360 L 260 290 L 420 260 L 560 190 L 660 150" fill="none" stroke="#4cd7f6" stroke-dasharray="8 6" stroke-width="2"></path>
+<path d="M 140 360 L 255 294 L 340 278" fill="none" stroke="#4edea3" stroke-width="2.5"></path>
+<path d="M 425 256 L 510 215" fill="none" stroke="#4edea3" stroke-width="2.5"></path>
+<line stroke="rgba(255, 180, 171, 0.45)" stroke-dasharray="4 4" stroke-width="1.5" x1="340" x2="425" y1="278" y2="256"></line>
+<g transform="translate(382, 232)">
+<rect fill="rgba(23, 27, 38, 0.9)" height="22" rx="4" width="112" x="-56" y="-12"></rect>
+<text fill="#ffb4ab" font-family="Geist, sans-serif" font-size="11" text-anchor="middle" x="0" y="3">轨迹缺口 · 无上报</text>
+</g>
+<g transform="translate(510, 215)">
+<circle cx="0" cy="0" fill="url(#vessel-glow)" r="28"></circle>
+<polygon fill="#438fff" points="0,-10 8,8 0,4 -8,8" stroke="#dfe2f1" stroke-width="1.2" transform="rotate(62)"></polygon>
+<g transform="translate(14, -22)">
+<rect fill="rgba(38, 42, 53, 0.92)" height="22" rx="4" width="84" x="0" y="0"></rect>
+<text fill="#dfe2f1" font-family="Geist, sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="42" y="15">海巡测绘-01</text>
+</g>
+</g>
+<g transform="translate(260, 290)">
+<circle cx="0" cy="0" fill="#4edea3" r="5"></circle>
+</g>
+<g transform="translate(610, 340)">
+<circle cx="0" cy="0" fill="#4cd7f6" r="5"></circle>
+</g>
+</svg>
+<div class="absolute top-3 left-3 px-space-sm py-1 rounded bg-surface-container-low/90 backdrop-blur-md">
+<span class="font-data-mono-sm text-data-mono-sm text-secondary">30°48.2'N 122°14.6'E</span>
+</div>
+<div class="absolute top-3 right-3 px-space-sm py-1 rounded bg-surface-container-low/90 backdrop-blur-md">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">比例尺 1:25,000</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-lg px-space-md py-space-sm flex items-center justify-between">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant" id="coord-readout">选中船位：30°46.81'N, 122°18.42'E | 非自动跟随 · 手动居中</span>
+<span class="font-label-caps text-label-caps text-secondary">WGS-84</span>
+</div>
+</section>
+<section class="lg:col-span-3 bg-surface-container-low rounded-xl p-space-lg flex flex-col gap-space-md shadow-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-xs">
+<h2 class="font-title-md text-title-md text-on-surface truncate" id="detail-title">海巡测绘-01 (USV-0101)</h2>
+<span class="px-2 py-0.5 rounded-full bg-primary-container/20 text-primary font-body-sm text-body-sm shrink-0">实时监控</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">东海航道测绘项目（只读）</p>
+</div>
+<div class="flex flex-col gap-space-sm flex-1">
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">通信状态</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">10:24:05</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-body-md text-body-md text-on-surface font-medium">在线 · 主链路稳定</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">作业状态</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">最新值 10:24:05</span>
+</div>
+<span class="font-body-md text-body-md text-secondary font-medium">航行中</span>
+</div>
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">定位状态</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">最新值 10:24:05</span>
+</div>
+<span class="font-body-md text-body-md text-tertiary font-medium">RTK 固定解</span>
+</div>
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">电量状态</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">10:24:00</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-data-mono-md text-data-mono-md text-on-surface">电池 A 78% / 26.4V</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 78%;"></div>
+</div>
+</div>
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">测量设备状态</span>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface">多波束测深仪</span>
+<span class="font-data-mono-sm text-data-mono-sm text-tertiary">正常 10:24:02</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface">侧扫声呐</span>
+<span class="font-data-mono-sm text-data-mono-sm text-error">异常 · 原始码 E-402 10:19:40</span>
+</div>
+</div>
+</div>
+<a class="bg-error-container/40 hover:bg-error-container/60 rounded-lg p-space-md flex items-start gap-space-sm transition-colors" data-path="alerts" href="#">
+<span class="material-symbols-outlined text-error text-[18px] shrink-0 mt-0.5">warning</span>
+<span class="font-body-sm text-body-sm text-on-error-container leading-snug">1 项未恢复告警 · 侧扫声呐异常 (E-402)，点击前往告警中心核对</span>
+</a>
+</section>
+</div>
+<script>
+    (function () {
+      const btnFollow = document.getElementById('btn-follow');
+      const coordReadout = document.getElementById('coord-readout');
+      let following = false;
+
+      if (btnFollow && coordReadout) {
+        btnFollow.addEventListener('click', () => {
+          following = !following;
+          if (following) {
+            btnFollow.classList.remove('bg-surface-container-high', 'text-on-surface');
+            btnFollow.classList.add('bg-secondary-container', 'text-on-secondary-container');
+            coordReadout.textContent = "选中船位：30°46.81'N, 122°18.42'E | 自动跟随中 · 实时锁定";
+          } else {
+            btnFollow.classList.add('bg-surface-container-high', 'text-on-surface');
+            btnFollow.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+            coordReadout.textContent = "选中船位：30°46.81'N, 122°18.42'E | 非自动跟随 · 手动居中";
+          }
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low px-space-xl py-space-md flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant"><span>无人船远程管理系统 · 内部调度与监控平台</span><span>状态有文字与时间 · 非阻断式告警提示</span></footer></div></body></html>

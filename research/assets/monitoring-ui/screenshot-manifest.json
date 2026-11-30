@@ -1,0 +1,110 @@
+[
+  {
+    "file": "fleetviewer-overview.png",
+    "url": "https://sea-machines.com/wp-content/uploads/2025/08/FleetwideDashboard-1024x503.png",
+    "retrieved": "2026-11-25",
+    "bytes": 13550,
+    "dimensions": [
+      1024,
+      503
+    ],
+    "sha256": "2978e541c1617991afcb4034dc8c015ca9d9a659facdec0b307ef54544953201",
+    "provenance": "official published UI image; not a logged-in capture; visually inspected"
+  },
+  {
+    "file": "fleetviewer-history.png",
+    "url": "https://sea-machines.com/wp-content/uploads/2025/08/livearchived-1-1024x554.png",
+    "retrieved": "2026-11-25",
+    "bytes": 60834,
+    "dimensions": [
+      1024,
+      554
+    ],
+    "sha256": "2ae9a4dd3f033ce4489203b6f49c3a1a34e127502737798153b8a88f74682e33",
+    "provenance": "official published UI image; not a logged-in capture; visually inspected"
+  },
+  {
+    "file": "dji-project.webp",
+    "url": "https://fh.dji.com/user-manual/local-image/real-time-project-information/online-project-information/en/dock4-online-info-en.webp",
+    "retrieved": "2026-11-25",
+    "bytes": 193524,
+    "dimensions": [
+      1920,
+      965
+    ],
+    "sha256": "29ad7e49e15b8145fd9d1a8654a869520b5ba59afa8d1ea41de570e578fd9688",
+    "provenance": "official published UI image; not a logged-in capture; visually inspected"
+  },
+  {
+    "file": "dji-aircraft.jpg",
+    "url": "https://fh.dji.com/user-manual/local-image/real-time-project-information/online-project-information/aircraft-status.jpg",
+    "retrieved": "2026-11-25",
+    "bytes": 137178,
+    "dimensions": [
+      1556,
+      496
+    ],
+    "sha256": "712d60f2defbb6ab95c708a815083df165fb6674ea6ad890b9c0dd2958511446",
+    "provenance": "official published UI image; not a logged-in capture; visually inspected"
+  },
+  {
+    "file": "xplorerview.jpg",
+    "url": "https://static.wixstatic.com/media/3d6add_f582c4a45bd645f1a4ef4471398b4f09f000.jpg",
+    "retrieved": "2026-11-25",
+    "bytes": 192597,
+    "dimensions": [
+      1648,
+      1004
+    ],
+    "sha256": "fa7a3b279148cf5fc1c0ad00299359f342b6d983c06e72ac675a1858ee554f90",
+    "provenance": "official published UI image; not a logged-in capture; visually inspected"
+  },
+  {
+    "file": "flytbase-fleet.jpeg",
+    "url": "https://1675645432-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FTfYUUwVnoRyxqEi8UiRV%2Fuploads%2FKjbJcNMBRzgzP9vKpSlG%2FImage%2028-05-25%20at%206.46%E2%80%AFPM.jpeg?alt=media&token=dd569323-8b94-49c5-ae38-762b7e3bb054",
+    "retrieved": "2026-11-25",
+    "bytes": 396388,
+    "dimensions": [
+      1920,
+      993
+    ],
+    "sha256": "37ecee3bdef2be69a3513b73442e56a3c811e02a89a06ca33eb90d9b6ab9236c",
+    "provenance": "official published UI image; not a logged-in capture; visually inspected"
+  },
+  {
+    "file": "auterion-vehicles.png",
+    "url": "https://3329189600-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FFW1Ge1p1f6WHyiYCb146%2Fuploads%2Fgit-blob-5fe4227563377fa54ed155f90de418ccae68d7a9%2FScreenshot%202024-07-01%20at%2014.37.52.png?alt=media",
+    "retrieved": "2026-11-25",
+    "bytes": 530272,
+    "dimensions": [
+      3816,
+      1906
+    ],
+    "sha256": "8629b75c9452a9354e23378334fe3ed58575602b98146898b12b8b9c70567b00",
+    "provenance": "official published UI image; not a logged-in capture; visually inspected"
+  },
+  {
+    "file": "auterion-detail.png",
+    "url": "https://3329189600-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FFW1Ge1p1f6WHyiYCb146%2Fuploads%2Fgit-blob-1aca75fe4b38d4e4cf18bf18727b03962ff9fdc6%2FScreenshot%202024-07-01%20at%2013.53.36.png?alt=media",
+    "retrieved": "2026-11-25",
+    "bytes": 1736064,
+    "dimensions": [
+      3828,
+      1894
+    ],
+    "sha256": "907054b40d9c99f3d771bd2b9750a275cec8941a1a39ecd4e2e3f8883e180a0a",
+    "provenance": "official published UI image; not a logged-in capture; visually inspected"
+  },
+  {
+    "file": "auterion-groups.png",
+    "url": "https://3329189600-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FFW1Ge1p1f6WHyiYCb146%2Fuploads%2FK6PzpyTMMpvjxX6yBniC%2FScreenshot%202026-03-02%20at%2014.28.00.png?alt=media&token=813625ed-dc9c-4ae4-9b2d-77d3ca3c46b7",
+    "retrieved": "2026-11-25",
+    "bytes": 54788,
+    "dimensions": [
+      1260,
+      480
+    ],
+    "sha256": "9b50878fd39f962b1ebd93ff22769d17f4721552b97dc9595ae0a59043d337cf",
+    "provenance": "official published UI image; not a logged-in capture; visually inspected"
+  }
+]

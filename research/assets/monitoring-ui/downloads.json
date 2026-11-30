@@ -1,0 +1,46 @@
+[
+  {
+    "name": "fleetviewer-overview.png",
+    "url": "https://sea-machines.com/wp-content/uploads/2025/08/FleetwideDashboard-1024x503.png",
+    "bytes": 13550,
+    "type": "image/png"
+  },
+  {
+    "name": "fleetviewer-history.png",
+    "url": "https://sea-machines.com/wp-content/uploads/2025/08/livearchived-1-1024x554.png",
+    "bytes": 60834,
+    "type": "image/png"
+  },
+  {
+    "name": "dji-project.webp",
+    "url": "https://fh.dji.com/user-manual/local-image/real-time-project-information/online-project-information/en/dock4-online-info-en.webp",
+    "bytes": 193524,
+    "type": "image/webp"
+  },
+  {
+    "name": "dji-aircraft.jpg",
+    "url": "https://fh.dji.com/user-manual/local-image/real-time-project-information/online-project-information/aircraft-status.jpg",
+    "bytes": 137178,
+    "type": "image/jpeg"
+  },
+  {
+    "name": "xplorerview.jpg",
+    "url": "https://static.wixstatic.com/media/3d6add_f582c4a45bd645f1a4ef4471398b4f09f000.jpg",
+    "bytes": 192597,
+    "type": "image/jpeg"
+  },
+  {
+    "name": "auterion-suite.pdf",
+    "url": "https://auterion.com/wp-content/uploads/2025/08/M05-Auterion-Suite-Q3.pdf",
+    "bytes": 1970510,
+    "type": "application/pdf"
+  },
+  {
+    "name": "flytbase-page.html",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "name": "auterion-page.html",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

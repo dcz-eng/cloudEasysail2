@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "产品指标 · 结构与交互",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1280,
+      665
+    ]
+  },
+  "components": [
+    {
+      "id": "scope",
+      "type": "frontend",
+      "label": "统计范围与数据状态",
+      "sublabel": "统计期 · 环境 · 项目口径 · 版本",
+      "pos": [
+        70,
+        30
+      ],
+      "size": [
+        790,
+        64
+      ]
+    },
+    {
+      "id": "northstar",
+      "type": "frontend",
+      "label": "NS1 每周有效监控任务完成率",
+      "sublabel": "按开始周归批 · 成功数 / 任务数 · 待采集",
+      "pos": [
+        70,
+        145
+      ],
+      "size": [
+        790,
+        90
+      ]
+    },
+    {
+      "id": "availability",
+      "type": "frontend",
+      "label": "I1 状态可用覆盖",
+      "sublabel": "有效且及时 / 应观察点",
+      "pos": [
+        70,
+        285
+      ],
+      "size": [
+        365,
+        80
+      ]
+    },
+    {
+      "id": "lookup",
+      "type": "frontend",
+      "label": "I2 正确查船",
+      "sublabel": "独立正确 / 查船任务",
+      "pos": [
+        495,
+        285
+      ],
+      "size": [
+        365,
+        80
+      ]
+    },
+    {
+      "id": "discovery",
+      "type": "frontend",
+      "label": "I3 视觉异常发现",
+      "sublabel": "已发现 / 应呈现机会",
+      "pos": [
+        70,
+        410
+      ],
+      "size": [
+        365,
+        80
+      ]
+    },
+    {
+      "id": "history",
+      "type": "frontend",
+      "label": "I4 原项目历史回查",
+      "sublabel": "独立正确 / 回查任务",
+      "pos": [
+        495,
+        410
+      ],
+      "size": [
+        365,
+        80
+      ]
+    },
+    {
+      "id": "health",
+      "type": "frontend",
+      "label": "H1–H6 健康与质量护栏",
+      "sublabel": "事实 · 查询 · 时延 · 采集 · 判定 · 容量",
+      "pos": [
+        70,
+        540
+      ],
+      "size": [
+        365,
+        75
+      ]
+    },
+    {
+      "id": "economics",
+      "type": "frontend",
+      "label": "B1–B2 内部经营与效率",
+      "sublabel": "月度平台成本 · 分类型任务耗时",
+      "pos": [
+        495,
+        540
+      ],
+      "size": [
+        365,
+        75
+      ]
+    },
+    {
+      "id": "warnings",
+      "type": "frontend",
+      "label": "产品指标预警",
+      "sublabel": "R1 趋势偏离 · R2 违规 · R3 不可判定",
+      "pos": [
+        940,
+        410
+      ],
+      "size": [
+        290,
+        80
+      ]
+    },
+    {
+      "id": "evidence",
+      "type": "frontend",
+      "label": "口径与样本明细",
+      "sublabel": "分子 / 分母 · 未核验 · 失败原因",
+      "pos": [
+        940,
+        145
+      ],
+      "size": [
+        290,
+        90
+      ]
+    },
+    {
+      "id": "investigate",
+      "type": "frontend",
+      "label": "核对来源并调查",
+      "sublabel": "保留分析上下文 · 不改变船舶告警",
+      "pos": [
+        940,
+        540
+      ],
+      "size": [
+        290,
+        75
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "inspect-metric",
+      "from": "northstar",
+      "to": "evidence",
+      "label": "点开",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "inspect-warning",
+      "from": "warnings",
+      "to": "investigate",
+      "label": "核对",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelDy": 24
+    }
+  ]
+}

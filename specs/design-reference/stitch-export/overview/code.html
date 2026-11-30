@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-container-high":"#262a35","on-secondary-container":"#00424e","on-primary-fixed":"#001b3f","primary-container":"#438fff","surface-container-low":"#171b26","surface-dim":"#0f131d","on-background":"#dfe2f1","outline-variant":"#414754","inverse-on-surface":"#2c303b","error-container":"#93000a","surface-tint":"#abc7ff","on-primary":"#002f65","background":"#0f131d","surface-container-lowest":"#0a0e18","on-surface":"#dfe2f1","on-tertiary":"#003824","on-surface-variant":"#c1c6d7","secondary-fixed":"#acedff","primary":"#abc7ff","on-tertiary-fixed-variant":"#005236","on-primary-container":"#002959","inverse-surface":"#dfe2f1","surface":"#0f131d","surface-container-highest":"#313540","on-error":"#690005","on-secondary-fixed":"#001f26","surface-variant":"#313540","secondary-fixed-dim":"#4cd7f6","primary-fixed-dim":"#abc7ff","secondary":"#4cd7f6","tertiary":"#4edea3","on-tertiary-container":"#00311f","on-error-container":"#ffdad6","outline":"#8b91a0","error":"#ffb4ab","on-tertiary-fixed":"#002113","primary-fixed":"#d7e3ff","inverse-primary":"#005cbb","on-secondary-fixed-variant":"#004e5c","secondary-container":"#03b5d3","tertiary-fixed-dim":"#4edea3","tertiary-container":"#00a572","tertiary-fixed":"#6ffbbe","surface-container":"#1c1f2a","on-primary-fixed-variant":"#00458f","surface-bright":"#353944","on-secondary":"#003640"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xl":"1.5rem","space-xs":"0.25rem","gutter":"0.75rem","gutter-desktop":"1rem","space-lg":"1rem","space-md":"0.75rem","margin-desktop":"1.5rem","margin":"1rem","space-sm":"0.5rem"},"fontFamily":{"title-md":["Geist"],"body-md":["Geist"],"headline-sm":["Space Grotesk"],"data-mono-md":["JetBrains Mono"],"body-lg":["Geist"],"headline-lg":["Space Grotesk"],"data-mono-lg":["JetBrains Mono"],"body-sm":["Geist"],"data-mono-sm":["JetBrains Mono"],"display-lg":["Space Grotesk"],"headline-md":["Space Grotesk"],"label-caps":["JetBrains Mono"]},"fontSize":{"title-md":["15px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"body-md":["13px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"data-mono-md":["13px",{"lineHeight":"16px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-lg":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"data-mono-lg":["16px",{"lineHeight":"20px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"400"}],"data-mono-sm":["11px",{"lineHeight":"14px","letterSpacing":"0em","fontWeight":"500"}],"display-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"label-caps":["10px",{"lineHeight":"12px","letterSpacing":"0.08em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-60 bg-surface-container-low z-50 flex flex-col py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="px-space-lg mb-space-xl flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary-container text-[20px]">directions_boat</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface tracking-tight leading-tight">无人船远程管理系统</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">AeroMarine Hub</span></div></div><nav class="flex-1 px-space-sm flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a aria-current="page" class="flex items-center px-space-md py-space-sm rounded-lg transition-all bg-primary-container text-on-primary-container font-semibold" data-path="overview" href="#"><span class="material-symbols-outlined mr-space-sm text-[18px]">dashboard</span><span>多项目总览</span></a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="map" href="#"><span class="material-symbols-outlined mr-space-sm text-[18px]">map</span><span>地图与作业监控</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="alerts" href="#"><span class="flex items-center"><span class="material-symbols-outlined mr-space-sm text-[18px]">warning</span><span>告警中心</span></span><span class="px-1.5 py-0.5 rounded-full bg-error text-on-error font-data-mono-sm text-data-mono-sm">3</span></a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="history" href="#"><span class="material-symbols-outlined mr-space-sm text-[18px]">history</span><span>历史查询</span></a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="management" href="#"><span class="material-symbols-outlined mr-space-sm text-[18px]">settings</span><span>项目与船舶管理</span></a></nav></aside><div class="pl-60 min-h-screen flex flex-col"><header class="fixed top-0 left-60 right-0 h-14 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">DISPATCH COMMAND</span></div><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high text-tertiary font-body-sm text-body-sm"><span class="w-2 h-2 rounded-full bg-tertiary"></span><span>实时数据已连接</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">管理员·全部项目可见</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-14 flex-1 bg-surface w-full"><div class="flex flex-col w-full">
+<div class="px-space-xl py-space-lg flex flex-col gap-space-lg">
+<!-- 1. 顶部统计口径条 -->
+<div class="bg-surface-container-low rounded-xl px-space-lg py-space-md flex flex-wrap items-center justify-between gap-space-md shadow-sm">
+<div class="flex flex-wrap items-center gap-space-md min-w-0">
+<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-lg bg-primary-container text-on-primary-container font-body-sm text-body-sm font-semibold shrink-0 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-on-primary-container"></span>
+          全平台（全部项目，含未分配船舶）
+        </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">
+          统计口径：实时汇总各项目现场及未分配船舶最新上报心跳与遥测状态
+        </span>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="material-symbols-outlined text-secondary text-[16px]">sync</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">数据刷新于 <span class="text-secondary">14:32:08</span></span>
+</div>
+</div>
+<!-- 2. 六个指标卡片（横向排列） -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-space-md">
+<!-- 登记船舶总数 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-sm shadow-sm hover:bg-surface-container-high transition-colors relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">登记船舶总数</span>
+<span class="material-symbols-outlined text-primary text-[18px]">directions_boat</span>
+</div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-lg text-headline-lg text-on-surface font-data-mono-lg">1,000</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">艘</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline">登记不等于上线</span>
+</div>
+<!-- 当前在线船舶 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-sm shadow-sm hover:bg-surface-container-high transition-colors relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">当前在线船舶</span>
+<span class="w-2 h-2 rounded-full bg-tertiary shadow-[0_0_8px_rgba(78,222,163,0.6)]"></span>
+</div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-lg text-headline-lg text-tertiary font-data-mono-lg">482</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">艘</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline">近 60 秒有心跳上报</span>
+</div>
+<!-- 当前异常船舶数 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-sm shadow-sm hover:bg-surface-container-high transition-colors relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">当前异常船舶数</span>
+<span class="material-symbols-outlined text-error text-[18px]">report_problem</span>
+</div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-lg text-headline-lg text-error font-data-mono-lg">18</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">艘</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline">在线船与异常船可重叠</span>
+</div>
+<!-- 未恢复告警总条数 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-sm shadow-sm hover:bg-surface-container-high transition-colors relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">未恢复告警总条数</span>
+<span class="material-symbols-outlined text-error text-[18px]">notifications_active</span>
+</div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-lg text-headline-lg text-error font-data-mono-lg">24</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">条</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline">单船可并发多条告警</span>
+</div>
+<!-- 失联船舶数 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-sm shadow-sm hover:bg-surface-container-high transition-colors relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">失联船舶数</span>
+<span class="material-symbols-outlined text-outline text-[18px]">signal_disconnected</span>
+</div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-lg text-headline-lg text-on-surface font-data-mono-lg">7</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">艘</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline">通信超时未上报</span>
+</div>
+<!-- 未分配船舶数 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-sm shadow-sm hover:bg-surface-container-high transition-colors relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">未分配船舶数</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">inventory_2</span>
+</div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-lg text-headline-lg text-secondary font-data-mono-lg">12</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">艘</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline">待调配至项目现场</span>
+</div>
+</div>
+<!-- 3. 筛选栏 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-wrap items-center justify-between gap-space-md shadow-sm">
+<div class="flex flex-wrap items-center gap-space-md flex-1 min-w-0">
+<!-- 搜索框 -->
+<div class="relative flex-1 min-w-[220px] max-w-xs">
+<span class="material-symbols-outlined text-outline text-[18px] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+<input class="w-full bg-surface-container-lowest text-on-surface placeholder-outline rounded-lg pl-9 pr-3 py-2 font-body-md text-body-md focus:outline-none focus:bg-surface-container-high transition-colors" id="filter-search" placeholder="搜索船舶编号或名称..." type="text"/>
+</div>
+<!-- 下拉：全部项目（含未分配） -->
+<div class="relative min-w-[180px]">
+<select class="w-full appearance-none bg-surface-container-lowest text-on-surface rounded-lg pl-3 pr-8 py-2 font-body-md text-body-md focus:outline-none focus:bg-surface-container-high transition-colors cursor-pointer" id="filter-project">
+<option value="all">全部项目（含未分配）</option>
+<option value="长江口航道测绘">长江口航道测绘</option>
+<option value="太湖蓝藻水文监测">太湖蓝藻水文监测</option>
+<option value="珠江口水深地形勘测">珠江口水深地形勘测</option>
+<option value="舟山近海风电巡检">舟山近海风电巡检</option>
+<option value="未分配">未分配</option>
+</select>
+<span class="material-symbols-outlined text-outline text-[18px] absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+<!-- 下拉：全部状态 -->
+<div class="relative min-w-[140px]">
+<select class="w-full appearance-none bg-surface-container-lowest text-on-surface rounded-lg pl-3 pr-8 py-2 font-body-md text-body-md focus:outline-none focus:bg-surface-container-high transition-colors cursor-pointer" id="filter-status">
+<option value="all">全部状态</option>
+<option value="在线">在线</option>
+<option value="失联">失联</option>
+<option value="异常">异常</option>
+</select>
+<span class="material-symbols-outlined text-outline text-[18px] absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+<!-- 复选框：仅看异常 -->
+<label class="inline-flex items-center gap-2 cursor-pointer select-none px-space-sm py-1.5 rounded-lg hover:bg-surface-container transition-colors">
+<input class="w-4 h-4 rounded accent-primary-container bg-surface-container-lowest cursor-pointer" id="filter-abnormal" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">仅看异常</span>
+</label>
+</div>
+<!-- 重置按钮 -->
+<button class="inline-flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-colors cursor-pointer" id="filter-reset" type="button">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+<span>重置</span>
+</button>
+</div>
+<!-- 4. 项目现场摘要（4 个卡片横向排列） -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-1 h-4 rounded-full bg-primary-container"></span>
+<h2 class="font-title-md text-title-md text-on-surface">项目现场摘要</h2>
+</div>
+<span class="font-label-caps text-label-caps text-outline uppercase">ACTIVE MISSION SITES · 4</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- 项目 1: 长江口航道测绘 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-md shadow-sm hover:bg-surface-container-high transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">长江口航道测绘</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">最后更新 14:32:05</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-tertiary shrink-0 mt-1.5"></span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm bg-surface-container-low rounded-lg p-space-sm">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">登记船舶</span>
+<span class="font-data-mono-md text-data-mono-md text-on-surface mt-0.5">320</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">当前在线</span>
+<span class="font-data-mono-md text-data-mono-md text-tertiary mt-0.5">164</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">当前异常</span>
+<span class="font-data-mono-md text-data-mono-md text-error mt-0.5">6</span>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-1.5 py-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary font-body-sm text-body-sm font-semibold transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">map</span>
+<span>进入地图</span>
+</a>
+</div>
+<!-- 项目 2: 太湖蓝藻水文监测 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-md shadow-sm hover:bg-surface-container-high transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">太湖蓝藻水文监测</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">最后更新 14:31:58</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-tertiary shrink-0 mt-1.5"></span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm bg-surface-container-low rounded-lg p-space-sm">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">登记船舶</span>
+<span class="font-data-mono-md text-data-mono-md text-on-surface mt-0.5">240</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">当前在线</span>
+<span class="font-data-mono-md text-data-mono-md text-tertiary mt-0.5">128</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">当前异常</span>
+<span class="font-data-mono-md text-data-mono-md text-error mt-0.5">4</span>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-1.5 py-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary font-body-sm text-body-sm font-semibold transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">map</span>
+<span>进入地图</span>
+</a>
+</div>
+<!-- 项目 3: 珠江口水深地形勘测 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-md shadow-sm hover:bg-surface-container-high transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">珠江口水深地形勘测</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">最后更新 14:32:01</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-tertiary shrink-0 mt-1.5"></span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm bg-surface-container-low rounded-lg p-space-sm">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">登记船舶</span>
+<span class="font-data-mono-md text-data-mono-md text-on-surface mt-0.5">280</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">当前在线</span>
+<span class="font-data-mono-md text-data-mono-md text-tertiary mt-0.5">115</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">当前异常</span>
+<span class="font-data-mono-md text-data-mono-md text-error mt-0.5">5</span>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-1.5 py-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary font-body-sm text-body-sm font-semibold transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">map</span>
+<span>进入地图</span>
+</a>
+</div>
+<!-- 项目 4: 舟山近海风电巡检 -->
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-md shadow-sm hover:bg-surface-container-high transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">舟山近海风电巡检</span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">最后更新 14:31:45</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-tertiary shrink-0 mt-1.5"></span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm bg-surface-container-low rounded-lg p-space-sm">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">登记船舶</span>
+<span class="font-data-mono-md text-data-mono-md text-on-surface mt-0.5">148</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">当前在线</span>
+<span class="font-data-mono-md text-data-mono-md text-tertiary mt-0.5">75</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">当前异常</span>
+<span class="font-data-mono-md text-data-mono-md text-error mt-0.5">3</span>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-1.5 py-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary font-body-sm text-body-sm font-semibold transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">map</span>
+<span>进入地图</span>
+</a>
+</div>
+</div>
+</div>
+<!-- 5. 全平台船舶状态列表 -->
+<div class="bg-surface-container rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="px-space-lg py-space-md bg-surface-container-low flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-1 h-4 rounded-full bg-secondary"></span>
+<h2 class="font-title-md text-title-md text-on-surface">全平台船舶状态列表</h2>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-data-mono-sm text-data-mono-sm text-on-surface-variant" id="vessel-count-badge">6 艘</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">只读监控视图 · 状态含文字与最后上报时间</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-lowest text-on-surface-variant font-label-caps text-label-caps uppercase">
+<th class="px-space-lg py-space-md font-semibold">船舶编号 / 名称</th>
+<th class="px-space-md py-space-md font-semibold">当前归属项目</th>
+<th class="px-space-md py-space-md font-semibold">通信状态</th>
+<th class="px-space-md py-space-md font-semibold">作业状态</th>
+<th class="px-space-md py-space-md font-semibold">定位状态</th>
+<th class="px-space-md py-space-md font-semibold">电量</th>
+<th class="px-space-md py-space-md font-semibold">测量设备状态</th>
+<th class="px-space-md py-space-md font-semibold">当前未恢复告警</th>
+<th class="px-space-lg py-space-md font-semibold text-right">操作</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md" id="vessel-table-body">
+<!-- Row 1: USV-001 海巡测绘01 -->
+<tr class="vessel-row bg-surface-container hover:bg-surface-container-high transition-colors" data-abnormal="false" data-code="USV-001" data-comm="在线" data-name="海巡测绘01" data-project="长江口航道测绘">
+<td class="px-space-lg py-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono-md text-data-mono-md text-primary">USV-001</span>
+<span class="font-body-sm text-body-sm text-on-surface">海巡测绘01</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-on-surface">长江口航道测绘</td>
+<td class="px-space-md py-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="inline-flex items-center gap-1.5 text-tertiary font-body-sm text-body-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>在线
+                  </span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">14:32:06</span>
+</div>
+</td>
+<td class="px-space-md py-space-md">
+<span class="px-2 py-0.5 rounded bg-primary-container/20 text-primary font-body-sm text-body-sm">自动巡航测绘</span>
+</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-tertiary">RTK 固定解</td>
+<td class="px-space-md py-space-md">
+<div class="flex items-center gap-2">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 86%"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface">86%</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-tertiary font-body-sm text-body-sm">多波束正常</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-outline">0 条</td>
+<td class="px-space-lg py-space-md text-right">
+<a class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary-container font-body-sm text-body-sm transition-colors" href="#">
+<span>查看监控</span>
+</a>
+</td>
+</tr>
+<!-- Row 2: USV-014 珠江勘测14 -->
+<tr class="vessel-row bg-surface-container-low hover:bg-surface-container-high transition-colors" data-abnormal="true" data-code="USV-014" data-comm="在线" data-name="珠江勘测14" data-project="珠江口水深地形勘测">
+<td class="px-space-lg py-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono-md text-data-mono-md text-primary">USV-014</span>
+<span class="font-body-sm text-body-sm text-on-surface">珠江勘测14</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-on-surface">珠江口水深地形勘测</td>
+<td class="px-space-md py-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="inline-flex items-center gap-1.5 text-tertiary font-body-sm text-body-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>在线
+                  </span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">14:32:01</span>
+</div>
+</td>
+<td class="px-space-md py-space-md">
+<span class="px-2 py-0.5 rounded bg-error-container/40 text-error font-body-sm text-body-sm">障碍避让悬停</span>
+</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-secondary">RTK 浮点解</td>
+<td class="px-space-md py-space-md">
+<div class="flex items-center gap-2">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-error rounded-full" style="width: 18%"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-error">18%</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-error font-body-sm text-body-sm">侧扫声呐异常</td>
+<td class="px-space-md py-space-md">
+<span class="px-2 py-0.5 rounded-full bg-error text-on-error font-data-mono-sm text-data-mono-sm">2 条</span>
+</td>
+<td class="px-space-lg py-space-md text-right">
+<a class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary-container font-body-sm text-body-sm transition-colors" href="#">
+<span>查看监控</span>
+</a>
+</td>
+</tr>
+<!-- Row 3: USV-028 太湖水文28 -->
+<tr class="vessel-row bg-surface-container hover:bg-surface-container-high transition-colors" data-abnormal="false" data-code="USV-028" data-comm="在线" data-name="太湖水文28" data-project="太湖蓝藻水文监测">
+<td class="px-space-lg py-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono-md text-data-mono-md text-primary">USV-028</span>
+<span class="font-body-sm text-body-sm text-on-surface">太湖水文28</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-on-surface">太湖蓝藻水文监测</td>
+<td class="px-space-md py-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="inline-flex items-center gap-1.5 text-tertiary font-body-sm text-body-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>在线
+                  </span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">14:31:58</span>
+</div>
+</td>
+<td class="px-space-md py-space-md">
+<span class="px-2 py-0.5 rounded bg-primary-container/20 text-primary font-body-sm text-body-sm">定点采样中</span>
+</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-tertiary">RTK 固定解</td>
+<td class="px-space-md py-space-md">
+<div class="flex items-center gap-2">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 74%"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface">74%</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-tertiary font-body-sm text-body-sm">水质仪正常</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-outline">0 条</td>
+<td class="px-space-lg py-space-md text-right">
+<a class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary-container font-body-sm text-body-sm transition-colors" href="#">
+<span>查看监控</span>
+</a>
+</td>
+</tr>
+<!-- Row 4: USV-052 舟山巡检52 -->
+<tr class="vessel-row bg-surface-container-low hover:bg-surface-container-high transition-colors" data-abnormal="true" data-code="USV-052" data-comm="失联" data-name="舟山巡检52" data-project="舟山近海风电巡检">
+<td class="px-space-lg py-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono-md text-data-mono-md text-primary">USV-052</span>
+<span class="font-body-sm text-body-sm text-on-surface">舟山巡检52</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-on-surface">舟山近海风电巡检</td>
+<td class="px-space-md py-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="inline-flex items-center gap-1.5 text-error font-body-sm text-body-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>失联
+                  </span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">14:18:12</span>
+</div>
+</td>
+<td class="px-space-md py-space-md">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-body-sm text-body-sm">状态未知</span>
+</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-outline">信号丢失</td>
+<td class="px-space-md py-space-md">
+<div class="flex items-center gap-2">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 42%"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">42%</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-outline font-body-sm text-body-sm">通信中断</td>
+<td class="px-space-md py-space-md">
+<span class="px-2 py-0.5 rounded-full bg-error text-on-error font-data-mono-sm text-data-mono-sm">1 条</span>
+</td>
+<td class="px-space-lg py-space-md text-right">
+<a class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary-container font-body-sm text-body-sm transition-colors" href="#">
+<span>查看监控</span>
+</a>
+</td>
+</tr>
+<!-- Row 5: USV-099 备用测试99 -->
+<tr class="vessel-row bg-surface-container hover:bg-surface-container-high transition-colors" data-abnormal="false" data-code="USV-099" data-comm="在线" data-name="备用测试99" data-project="未分配">
+<td class="px-space-lg py-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono-md text-data-mono-md text-primary">USV-099</span>
+<span class="font-body-sm text-body-sm text-on-surface">备用测试99</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-secondary">未分配</td>
+<td class="px-space-md py-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="inline-flex items-center gap-1.5 text-tertiary font-body-sm text-body-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>在线
+                  </span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">14:32:04</span>
+</div>
+</td>
+<td class="px-space-md py-space-md">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-body-sm text-body-sm">码头待命</span>
+</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-tertiary">RTK 固定解</td>
+<td class="px-space-md py-space-md">
+<div class="flex items-center gap-2">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 98%"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface">98%</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-on-surface-variant font-body-sm text-body-sm">未挂载载荷</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-outline">0 条</td>
+<td class="px-space-lg py-space-md text-right">
+<a class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary-container font-body-sm text-body-sm transition-colors" href="#">
+<span>查看监控</span>
+</a>
+</td>
+</tr>
+<!-- Row 6: USV-105 长江测绘05 -->
+<tr class="vessel-row bg-surface-container-low hover:bg-surface-container-high transition-colors" data-abnormal="false" data-code="USV-105" data-comm="在线" data-name="长江测绘05" data-project="长江口航道测绘">
+<td class="px-space-lg py-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono-md text-data-mono-md text-primary">USV-105</span>
+<span class="font-body-sm text-body-sm text-on-surface">长江测绘05</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-on-surface">长江口航道测绘</td>
+<td class="px-space-md py-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="inline-flex items-center gap-1.5 text-tertiary font-body-sm text-body-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>在线
+                  </span>
+<span class="font-data-mono-sm text-data-mono-sm text-outline">14:32:07</span>
+</div>
+</td>
+<td class="px-space-md py-space-md">
+<span class="px-2 py-0.5 rounded bg-primary-container/20 text-primary font-body-sm text-body-sm">返航途中</span>
+</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-tertiary">RTK 固定解</td>
+<td class="px-space-md py-space-md">
+<div class="flex items-center gap-2">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 63%"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface">63%</span>
+</div>
+</td>
+<td class="px-space-md py-space-md text-tertiary font-body-sm text-body-sm">ADCP 正常</td>
+<td class="px-space-md py-space-md font-data-mono-sm text-data-mono-sm text-outline">0 条</td>
+<td class="px-space-lg py-space-md text-right">
+<a class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary-container font-body-sm text-body-sm transition-colors" href="#">
+<span>查看监控</span>
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<script>
+    (function () {
+      const searchInput = document.getElementById('filter-search');
+      const projectSelect = document.getElementById('filter-project');
+      const statusSelect = document.getElementById('filter-status');
+      const abnormalCheckbox = document.getElementById('filter-abnormal');
+      const resetBtn = document.getElementById('filter-reset');
+      const rows = document.querySelectorAll('.vessel-row');
+      const countBadge = document.getElementById('vessel-count-badge');
+
+      function applyFilters() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        const project = projectSelect.value;
+        const status = statusSelect.value;
+        const onlyAbnormal = abnormalCheckbox.checked;
+        let visibleCount = 0;
+
+        rows.forEach((row) => {
+          const code = (row.dataset.code || '').toLowerCase();
+          const name = (row.dataset.name || '').toLowerCase();
+          const rowProject = row.dataset.project || '';
+          const rowComm = row.dataset.comm || '';
+          const isAbnormal = row.dataset.abnormal === 'true';
+
+          const matchesSearch = !query || code.includes(query) || name.includes(query);
+          const matchesProject = project === 'all' || rowProject === project;
+          const matchesStatus =
+            status === 'all' ||
+            (status === '异常' ? isAbnormal : rowComm === status);
+          const matchesAbnormal = !onlyAbnormal || isAbnormal;
+
+          if (matchesSearch && matchesProject && matchesStatus && matchesAbnormal) {
+            row.style.display = '';
+            visibleCount++;
+          } else {
+            row.style.display = 'none';
+          }
+        });
+
+        if (countBadge) {
+          countBadge.textContent = visibleCount + ' 艘';
+        }
+      }
+
+      searchInput.addEventListener('input', applyFilters);
+      projectSelect.addEventListener('change', applyFilters);
+      statusSelect.addEventListener('change', applyFilters);
+      abnormalCheckbox.addEventListener('change', applyFilters);
+
+      resetBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        projectSelect.value = 'all';
+        statusSelect.value = 'all';
+        abnormalCheckbox.checked = false;
+        applyFilters();
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low px-space-xl py-space-md flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant"><span>无人船远程管理系统 · 内部调度与监控平台</span><span>状态有文字与时间 · 非阻断式告警提示</span></footer></div></body></html>
