@@ -1,0 +1,9 @@
+{
+  "sourceHtml": "07-alarm-lifecycle.sequence.html",
+  "sourceHtmlSha256": "bc4fcc0b4fa21e7550c6b9f8309305efd81e438f406e5200f79fa23435e395d7",
+  "svg": "07-alarm-lifecycle.svg",
+  "svgSha256": "e95ae166d64118a447478be575ca3b28d330b37cf31810c282919e77d67f48b5",
+  "bytes": 145712,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "canonicalStateClean": true
+}

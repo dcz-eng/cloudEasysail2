@@ -1,0 +1,9 @@
+{
+  "sourceHtml": "06-web-sync.sequence.html",
+  "sourceHtmlSha256": "740bf3c0ee952c354543601ce3bfd2bf4287ef22eebaa230b694d6a0ec250927",
+  "svg": "06-web-sync.svg",
+  "svgSha256": "d55232e4363973a2bd437162f0a59be2470c43891439a201872c837deae12bf9",
+  "bytes": 147498,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "canonicalStateClean": true
+}

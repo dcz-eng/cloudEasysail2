@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\05-cloud-pipeline.architecture.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\05-cloud-pipeline.architecture.html",
+  "specification": {
+    "sha256": "91f697550971fd7a10c19f78b1e96a63e1692b34855331b698fbaad9247ffa82",
+    "bytes": 4269
+  },
+  "artifact": {
+    "sha256": "3ce4710c953473e74f5d2bf3a3d765a6d4f8e312725d0f24bf4b9375fe03d575",
+    "bytes": 808342
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

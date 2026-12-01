@@ -1,0 +1,9 @@
+{
+  "sourceHtml": "05-cloud-pipeline.architecture.html",
+  "sourceHtmlSha256": "3ce4710c953473e74f5d2bf3a3d765a6d4f8e312725d0f24bf4b9375fe03d575",
+  "svg": "05-cloud-pipeline.svg",
+  "svgSha256": "b6df1eb2ef97d41ff8bd854bef07982de7c38e68886cbf9048400b7ab57ae444",
+  "bytes": 151202,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "canonicalStateClean": true
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "遥测先到：持久待准入与恢复处理",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1500,
+      720
+    ],
+    "column_fit": "spread"
+  },
+  "participants": [
+    {
+      "id": "source",
+      "type": "backend",
+      "label": "现场适配"
+    },
+    {
+      "id": "broker",
+      "type": "messagebus",
+      "label": "Mosquitto"
+    },
+    {
+      "id": "ingress",
+      "type": "backend",
+      "label": "接入与准入"
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "PostgreSQL"
+    },
+    {
+      "id": "domain",
+      "type": "backend",
+      "label": "领域服务"
+    }
+  ],
+  "messages": [
+    {
+      "id": "fix-08-step-1",
+      "from": "source",
+      "to": "broker",
+      "label": "遥测M：presence尚未到",
+      "variant": "emphasis",
+      "y": 170
+    },
+    {
+      "id": "fix-08-step-2",
+      "from": "broker",
+      "to": "ingress",
+      "label": "受权上行M",
+      "variant": "default",
+      "y": 206
+    },
+    {
+      "id": "fix-08-step-3",
+      "from": "ingress",
+      "to": "db",
+      "label": "持久inbox：pending_presence",
+      "variant": "emphasis",
+      "y": 242
+    },
+    {
+      "id": "fix-08-step-4",
+      "from": "db",
+      "to": "ingress",
+      "label": "暂存已落盘：非业务成功",
+      "variant": "return",
+      "y": 278
+    },
+    {
+      "id": "fix-08-step-5",
+      "from": "ingress",
+      "to": "broker",
+      "label": "仅消费确认：不是提交回执",
+      "variant": "return",
+      "y": 314
+    },
+    {
+      "id": "fix-08-step-6",
+      "from": "source",
+      "to": "broker",
+      "label": "同一连接presence",
+      "variant": "default",
+      "y": 350
+    },
+    {
+      "id": "fix-08-step-7",
+      "from": "broker",
+      "to": "ingress",
+      "label": "校验并唤醒对应待处理项",
+      "variant": "default",
+      "y": 386
+    },
+    {
+      "id": "fix-08-step-8",
+      "from": "ingress",
+      "to": "domain",
+      "label": "按原观测时间重评M",
+      "variant": "emphasis",
+      "y": 422
+    },
+    {
+      "id": "fix-08-step-9",
+      "from": "domain",
+      "to": "db",
+      "label": "同事务提交事实、结果与事件",
+      "variant": "emphasis",
+      "y": 458
+    },
+    {
+      "id": "fix-08-step-10",
+      "from": "db",
+      "to": "domain",
+      "label": "COMMIT",
+      "variant": "return",
+      "y": 494
+    },
+    {
+      "id": "fix-08-step-11",
+      "from": "domain",
+      "to": "broker",
+      "label": "选用时：committed回执",
+      "variant": "dashed",
+      "y": 530
+    },
+    {
+      "id": "fix-08-step-12",
+      "from": "broker",
+      "to": "source",
+      "label": "匹配原消息后推进发送队列",
+      "variant": "dashed",
+      "y": 566
+    }
+  ],
+  "cards": []
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "分项数据可信度转换条件（各行独立）",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1320,
+      640
+    ],
+    "column_fit": "spread",
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "participants": [
+    {
+      "id": "unknown",
+      "type": "backend",
+      "label": "未知"
+    },
+    {
+      "id": "fresh",
+      "type": "backend",
+      "label": "实时有效"
+    },
+    {
+      "id": "stale",
+      "type": "backend",
+      "label": "已过期"
+    },
+    {
+      "id": "invalid",
+      "type": "security",
+      "label": "新近无效"
+    },
+    {
+      "id": "unsupported",
+      "type": "backend",
+      "label": "不支持"
+    }
+  ],
+  "messages": [
+    {
+      "id": "transition-1",
+      "from": "unknown",
+      "to": "fresh",
+      "y": 170,
+      "label": "新有效观测",
+      "variant": "emphasis"
+    },
+    {
+      "id": "transition-2",
+      "from": "unknown",
+      "to": "invalid",
+      "y": 208,
+      "label": "新观测明确无效",
+      "variant": "security"
+    },
+    {
+      "id": "transition-3",
+      "from": "fresh",
+      "to": "stale",
+      "y": 246,
+      "label": "到期或来源失效",
+      "variant": "dashed"
+    },
+    {
+      "id": "transition-4",
+      "from": "fresh",
+      "to": "invalid",
+      "y": 284,
+      "label": "更新无效观测",
+      "variant": "security"
+    },
+    {
+      "id": "transition-5",
+      "from": "fresh",
+      "to": "unknown",
+      "y": 322,
+      "label": "新证据明确未知",
+      "variant": "dashed"
+    },
+    {
+      "id": "transition-6",
+      "from": "invalid",
+      "to": "fresh",
+      "y": 360,
+      "label": "更新有效证据",
+      "variant": "emphasis"
+    },
+    {
+      "id": "transition-7",
+      "from": "stale",
+      "to": "fresh",
+      "y": 398,
+      "label": "更新有效证据",
+      "variant": "emphasis"
+    },
+    {
+      "id": "transition-8",
+      "from": "stale",
+      "to": "invalid",
+      "y": 436,
+      "label": "更新无效观测",
+      "variant": "security"
+    },
+    {
+      "id": "transition-9",
+      "from": "unknown",
+      "to": "unsupported",
+      "y": 474,
+      "label": "核验不支持",
+      "variant": "dashed"
+    },
+    {
+      "id": "transition-10",
+      "from": "unsupported",
+      "to": "unknown",
+      "y": 512,
+      "label": "已审核能力变更",
+      "variant": "default"
+    }
+  ],
+  "cards": []
+}

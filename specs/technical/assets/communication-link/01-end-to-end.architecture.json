@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "端到端通信与部署关系",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1390,
+      690
+    ]
+  },
+  "components": [
+    {
+      "id": "link-vessel-source",
+      "type": "external",
+      "label": "无人船与测量设备",
+      "sublabel": "船端状态 · 定位 · 电量 · 载荷",
+      "pos": [
+        80,
+        90
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "现场 · 已有数据源"
+    },
+    {
+      "id": "link-easysail-station",
+      "type": "backend",
+      "label": "EasySail 地面站",
+      "sublabel": "保留现场连接、协议解析与必要心跳",
+      "pos": [
+        80,
+        245
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "现场 · 复用已有能力"
+    },
+    {
+      "id": "link-monitor-adapter",
+      "type": "backend",
+      "label": "独立监控适配",
+      "sublabel": "来源 / 会话 / 观测时间 / 有效性",
+      "pos": [
+        80,
+        400
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "按需持久队列 · 补传待定"
+    },
+    {
+      "id": "link-telemetry-broker",
+      "type": "messagebus",
+      "label": "Mosquitto",
+      "sublabel": "MQTT over TLS · 来源认证 / ACL",
+      "pos": [
+        560,
+        400
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "云端 · 遥测接入"
+    },
+    {
+      "id": "link-domain-owner",
+      "type": "backend",
+      "label": "Spring Boot 领域单体",
+      "sublabel": "接入校验 · 归属 · 可信状态 · 告警",
+      "pos": [
+        560,
+        245
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "云端 · 唯一业务写入者"
+    },
+    {
+      "id": "link-durable-store",
+      "type": "database",
+      "label": "PostgreSQL 权威存储",
+      "sublabel": "历史 / 实例 / latest / 待发送事件",
+      "pos": [
+        560,
+        90
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "云端 · 同主库事务"
+    },
+    {
+      "id": "link-application-api",
+      "type": "backend",
+      "label": "查询、管理与事件模块",
+      "sublabel": "同一单体 · 鉴权 REST / SSE",
+      "pos": [
+        1040,
+        90
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "云端 · 水位 / 去重 / 重同步"
+    },
+    {
+      "id": "link-access-proxy",
+      "type": "security",
+      "label": "TLS 反向代理",
+      "sublabel": "同源 Web / API / SSE 访问入口",
+      "pos": [
+        1040,
+        245
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "云端 · 身份方案待确认"
+    },
+    {
+      "id": "link-manager-web",
+      "type": "frontend",
+      "label": "内部管理人员 Web",
+      "sublabel": "React / TypeScript / Ant Design",
+      "pos": [
+        1040,
+        400
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "浏览器 · MapLibre 地图"
+    },
+    {
+      "id": "link-map-resources",
+      "type": "external",
+      "label": "底图、样式与字形",
+      "sublabel": "资源授权与坐标策略待核验",
+      "pos": [
+        1040,
+        555
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "外部资源 · 待选定"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "01 现场采集",
+      "wraps": [
+        "link-vessel-source",
+        "link-easysail-station",
+        "link-monitor-adapter"
+      ],
+      "pad": 32
+    },
+    {
+      "kind": "region",
+      "label": "02 云端事实中心",
+      "wraps": [
+        "link-telemetry-broker",
+        "link-domain-owner",
+        "link-durable-store"
+      ],
+      "pad": 32
+    },
+    {
+      "kind": "region",
+      "label": "03 访问与展示",
+      "wraps": [
+        "link-application-api",
+        "link-access-proxy",
+        "link-manager-web",
+        "link-map-resources"
+      ],
+      "pad": 32
+    }
+  ],
+  "connections": [
+    {
+      "id": "link-local-telemetry",
+      "from": "link-vessel-source",
+      "to": "link-easysail-station",
+      "label": "现场协议遥测",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelAt": [
+        220,
+        210
+      ]
+    },
+    {
+      "id": "link-observe-parsed-data",
+      "from": "link-easysail-station",
+      "to": "link-monitor-adapter",
+      "label": "已解析观测 / 航线来源",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelAt": [
+        220,
+        365
+      ]
+    },
+    {
+      "id": "link-publish-telemetry",
+      "from": "link-monitor-adapter",
+      "to": "link-telemetry-broker",
+      "label": "出站 MQTT/TLS",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "link-ingest-validated",
+      "from": "link-telemetry-broker",
+      "to": "link-domain-owner",
+      "label": "身份映射 / 幂等校验",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "labelDx": -80,
+      "labelDy": -25
+    },
+    {
+      "id": "link-commit-facts",
+      "from": "link-domain-owner",
+      "to": "link-durable-store",
+      "label": "持久提交",
+      "fromSide": "top",
+      "toSide": "bottom"
+    },
+    {
+      "id": "link-read-committed",
+      "from": "link-durable-store",
+      "to": "link-application-api",
+      "label": "快照 / 提交后事件",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "link-serve-business",
+      "from": "link-application-api",
+      "to": "link-access-proxy",
+      "label": "REST 响应 / SSE 增量",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelDx": -80,
+      "labelDy": 50
+    },
+    {
+      "id": "link-deliver-view",
+      "from": "link-access-proxy",
+      "to": "link-manager-web",
+      "label": "HTTPS / SSE",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelDx": -80,
+      "labelDy": 50
+    },
+    {
+      "id": "link-query-and-manage",
+      "from": "link-application-api",
+      "to": "link-domain-owner",
+      "label": "查询 / 档案管理",
+      "variant": "dashed",
+      "fromSide": "left",
+      "toSide": "right"
+    },
+    {
+      "id": "link-optional-commit-receipt",
+      "from": "link-domain-owner",
+      "to": "link-telemetry-broker",
+      "label": "可选：提交收据",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelDx": 80,
+      "labelDy": 50
+    },
+    {
+      "id": "link-receipt-to-queue",
+      "from": "link-telemetry-broker",
+      "to": "link-monitor-adapter",
+      "label": "可选：专用回执",
+      "variant": "dashed",
+      "fromSide": "left",
+      "toSide": "right",
+      "labelDx": 0,
+      "labelDy": 45
+    },
+    {
+      "id": "link-load-map-assets",
+      "from": "link-map-resources",
+      "to": "link-manager-web",
+      "label": "地图资源",
+      "fromSide": "top",
+      "toSide": "bottom"
+    },
+    {
+      "id": "link-web-request",
+      "from": "link-manager-web",
+      "to": "link-access-proxy",
+      "label": "查询 / 档案管理请求",
+      "variant": "dashed",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "labelDx": 80,
+      "labelDy": -25
+    },
+    {
+      "id": "link-proxy-request",
+      "from": "link-access-proxy",
+      "to": "link-application-api",
+      "label": "鉴权 REST 请求",
+      "variant": "dashed",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "labelDx": 80,
+      "labelDy": -25
+    }
+  ],
+  "cards": []
+}

@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "云端数据处理与提交边界",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1320,
+      790
+    ]
+  },
+  "components": [
+    {
+      "id": "ingress",
+      "type": "messagebus",
+      "label": "授权上行",
+      "sublabel": "MQTT接入与有界队列",
+      "pos": [
+        60,
+        90
+      ],
+      "size": [
+        260,
+        76
+      ]
+    },
+    {
+      "id": "validation",
+      "type": "security",
+      "label": "契约校验",
+      "sublabel": "大小、编码、版本",
+      "pos": [
+        520,
+        90
+      ],
+      "size": [
+        260,
+        76
+      ]
+    },
+    {
+      "id": "identity",
+      "type": "security",
+      "label": "设备关联",
+      "sublabel": "身份、绑定、会话",
+      "pos": [
+        980,
+        90
+      ],
+      "size": [
+        260,
+        76
+      ]
+    },
+    {
+      "id": "domain",
+      "type": "backend",
+      "label": "领域事务",
+      "sublabel": "历史、归属、状态、告警",
+      "pos": [
+        980,
+        360
+      ],
+      "size": [
+        260,
+        76
+      ]
+    },
+    {
+      "id": "commit",
+      "type": "database",
+      "label": "持久提交",
+      "sublabel": "latest、样本、告警、事件",
+      "pos": [
+        520,
+        360
+      ],
+      "size": [
+        260,
+        76
+      ]
+    },
+    {
+      "id": "send",
+      "type": "backend",
+      "label": "提交后投递",
+      "sublabel": "SSE及选用时提交收据",
+      "pos": [
+        60,
+        360
+      ],
+      "size": [
+        260,
+        76
+      ]
+    },
+    {
+      "id": "quarantine",
+      "type": "security",
+      "label": "有界隔离",
+      "sublabel": "非法、越权、错绑",
+      "pos": [
+        520,
+        225
+      ],
+      "size": [
+        260,
+        76
+      ]
+    },
+    {
+      "id": "retry",
+      "type": "messagebus",
+      "label": "退避与背压",
+      "sublabel": "暂时失败，整体回滚",
+      "pos": [
+        980,
+        630
+      ],
+      "size": [
+        260,
+        76
+      ]
+    },
+    {
+      "id": "cache",
+      "type": "backend",
+      "label": "缓存副本",
+      "sublabel": "已提交版本，可重建",
+      "pos": [
+        520,
+        630
+      ],
+      "size": [
+        260,
+        76
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "processing-1",
+      "from": "ingress",
+      "to": "validation",
+      "label": "限长解码",
+      "variant": "default"
+    },
+    {
+      "id": "processing-2",
+      "from": "validation",
+      "to": "identity",
+      "label": "合法契约",
+      "variant": "default"
+    },
+    {
+      "id": "processing-3",
+      "from": "identity",
+      "to": "domain",
+      "label": "受信关联",
+      "variant": "default",
+      "labelAt": [
+        1110,
+        263
+      ]
+    },
+    {
+      "id": "processing-4",
+      "from": "domain",
+      "to": "commit",
+      "label": "同船串行与幂等",
+      "variant": "default"
+    },
+    {
+      "id": "processing-5",
+      "from": "commit",
+      "to": "send",
+      "label": "COMMIT之后",
+      "variant": "default"
+    },
+    {
+      "id": "processing-6",
+      "from": "validation",
+      "to": "quarantine",
+      "label": "非法",
+      "variant": "security",
+      "labelAt": [
+        650,
+        195
+      ]
+    },
+    {
+      "id": "processing-7",
+      "from": "identity",
+      "to": "quarantine",
+      "label": "越权或错绑",
+      "variant": "security",
+      "fromSide": "left",
+      "toSide": "right"
+    },
+    {
+      "id": "processing-8",
+      "from": "domain",
+      "to": "retry",
+      "label": "暂时失败",
+      "variant": "security",
+      "labelAt": [
+        1110,
+        533
+      ]
+    },
+    {
+      "id": "processing-9",
+      "from": "commit",
+      "to": "cache",
+      "label": "更新副本",
+      "variant": "default",
+      "labelAt": [
+        650,
+        533
+      ]
+    }
+  ],
+  "cards": []
+}

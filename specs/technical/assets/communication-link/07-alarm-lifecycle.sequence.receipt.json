@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "sequence",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\07-alarm-lifecycle.sequence.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\07-alarm-lifecycle.sequence.html",
+  "specification": {
+    "sha256": "dcb2c41e9cbb760b0f6a6b4ec76518920b5f4d42d350f326e8250abb5d372961",
+    "bytes": 2707
+  },
+  "artifact": {
+    "sha256": "bc4fcc0b4fa21e7550c6b9f8309305efd81e438f406e5200f79fa23435e395d7",
+    "bytes": 802253
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

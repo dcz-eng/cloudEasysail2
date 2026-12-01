@@ -1,0 +1,17 @@
+{
+  "scope": "documentation-only; no business code, deployment, or PoC execution",
+  "jsonExamplesParsed": 4,
+  "specificPocCases": {
+    "P2": 8,
+    "P3": 6,
+    "P5": 5
+  },
+  "diagramCount": 9,
+  "diagramManifestAndExportHashesVerified": true,
+  "diagramSvgXmlVerified": true,
+  "localLinksVerified": true,
+  "newDiagramLightDarkScreenshotsReviewed": true,
+  "originalSpecificationAndAgentsHashesUnchanged": true,
+  "openPolicy": "C05 / P3-06 offline recovery and recurrence instance reconstruction undecided",
+  "designSha256": "fb89ec698a58675162739340975a89ea32e4c37ccf2469377521e503a96d6def"
+}

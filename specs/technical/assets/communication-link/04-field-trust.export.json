@@ -1,0 +1,9 @@
+{
+  "sourceHtml": "04-field-trust.sequence.html",
+  "sourceHtmlSha256": "3247cea89c6cdfcfc0f7f0e59ddf964ae671f5af319a7cbb93fae2366ab75bac",
+  "svg": "04-field-trust.svg",
+  "svgSha256": "9295c12c272b2ac841a59cd1404ad56565e0173c5bf9abd1953e19cfa4c46383",
+  "bytes": 144920,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "canonicalStateClean": true
+}

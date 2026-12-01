@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "sequence",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\03-boat-connectivity.sequence.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\03-boat-connectivity.sequence.html",
+  "specification": {
+    "sha256": "927e1a796784adfb3daa8bb381b99de83923bd800e0c8f934eb9b03b5364bd73",
+    "bytes": 2205
+  },
+  "artifact": {
+    "sha256": "53007f42d08a410b31aa3a93d4530ee7c67f556409269abee8544225ea5c0fdc",
+    "bytes": 799841
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

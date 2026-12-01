@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\01-end-to-end.architecture.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\01-end-to-end.architecture.html",
+  "specification": {
+    "sha256": "4a111e50617b56c2357e050e59d7df528a09db82d352b9053ea178b9012fcd7b",
+    "bytes": 7972
+  },
+  "artifact": {
+    "sha256": "5285f9f5cb27a0617de2c282007c1acca0f43ca8e7ba0984e1aa20086451164c",
+    "bytes": 817549
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

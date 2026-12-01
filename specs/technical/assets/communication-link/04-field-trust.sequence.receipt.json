@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "sequence",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\04-field-trust.sequence.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\04-field-trust.sequence.html",
+  "specification": {
+    "sha256": "87287d02dcc9a1430cf74ca28d1087aa27c43c55174204dffd93d080c2a742aa",
+    "bytes": 2638
+  },
+  "artifact": {
+    "sha256": "3247cea89c6cdfcfc0f7f0e59ddf964ae671f5af319a7cbb93fae2366ab75bac",
+    "bytes": 801470
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

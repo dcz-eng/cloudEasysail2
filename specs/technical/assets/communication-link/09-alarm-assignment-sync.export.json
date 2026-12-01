@@ -1,0 +1,9 @@
+{
+  "sourceHtml": "09-alarm-assignment-sync.sequence.html",
+  "sourceHtmlSha256": "41efa7a17fce74c3317013c3d1978e0336fd33aba3830b396f0b586d1d9e9931",
+  "svg": "09-alarm-assignment-sync.svg",
+  "svgSha256": "ff537e9e315e7906e070c826a1b04e1239e590a97535b35754e1e80d8cbcb90d",
+  "bytes": 147740,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "canonicalStateClean": true
+}

@@ -1,0 +1,9 @@
+{
+  "sourceHtml": "02-first-connection.sequence.html",
+  "sourceHtmlSha256": "a963775257e16b3a2bdbedc9dc0d02e451f040fb84d88ea1674bfa05c5b02902",
+  "svg": "02-first-connection.svg",
+  "svgSha256": "9ead3ce117adb3ed955b788eedbb466069095677821d68594fd8bd0eb014ecec",
+  "bytes": 152134,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "canonicalStateClean": true
+}

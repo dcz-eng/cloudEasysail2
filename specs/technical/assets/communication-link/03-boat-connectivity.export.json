@@ -1,0 +1,9 @@
+{
+  "sourceHtml": "03-boat-connectivity.sequence.html",
+  "sourceHtmlSha256": "53007f42d08a410b31aa3a93d4530ee7c67f556409269abee8544225ea5c0fdc",
+  "svg": "03-boat-connectivity.svg",
+  "svgSha256": "ca21d1b68304f20a4aa4d56e1dc9eea1962b9b1edb420d08a7b3fbb6acda4d6c",
+  "bytes": 143341,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "canonicalStateClean": true
+}

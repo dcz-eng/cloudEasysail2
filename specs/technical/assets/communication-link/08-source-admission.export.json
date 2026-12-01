@@ -1,0 +1,9 @@
+{
+  "sourceHtml": "08-source-admission.sequence.html",
+  "sourceHtmlSha256": "cadca5b7ef08cbc213175eb80ba20d7208e6ea968183d25c721f9b9d1e24b304",
+  "svg": "08-source-admission.svg",
+  "svgSha256": "d6fe34fd7bccaaaefa6102ccc2bc45b68c8a875d06d748a573916a2c450770a6",
+  "bytes": 148255,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "canonicalStateClean": true
+}

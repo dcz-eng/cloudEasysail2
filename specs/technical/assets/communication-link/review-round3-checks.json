@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01",
+  "documentVersion": "v0.3",
+  "scope": "documentation only; no implementation, deployment, or PoC execution",
+  "jsonExamplesParsed": 4,
+  "routeExampleContentHashVerified": true,
+  "specificPocCases": {
+    "P2": 13,
+    "P3": 8,
+    "P5": 7
+  },
+  "explicitApplicabilityColumns": true,
+  "c05OriginalPolicyAndP3_06Preserved": true,
+  "diagramCount": 9,
+  "diagramSpecificationsHtmlSvgUnchanged": true,
+  "diagramXmlAndManifestReceiptsVerified": true,
+  "localLinksVerified": true,
+  "browserCheckThisRound": "not rerun; unchanged diagram artifacts retain prior evidence",
+  "visualReviewThisRound": "not repeated; unchanged diagram artifacts retain prior evidence",
+  "prdUxAcceptanceBaselineAgentsUnchanged": true,
+  "changedExistingFiles": [
+    "specs/technical/03-通信与数据链路设计.md",
+    "specs/technical/assets/communication-link/diagram-checks.md"
+  ],
+  "designSha256": "2e6c1e6c521c60bc19322ab99c55aa0c1d43b97a79c48035c9e5b24e1f1b92c0"
+}

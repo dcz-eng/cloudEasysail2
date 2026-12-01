@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "sequence",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\02-first-connection.sequence.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\02-first-connection.sequence.html",
+  "specification": {
+    "sha256": "f7e71e129ec89c6c8516e039b9149e34875b2cb0153d8cedd66428c12b2a46cd",
+    "bytes": 3915
+  },
+  "artifact": {
+    "sha256": "a963775257e16b3a2bdbedc9dc0d02e451f040fb84d88ea1674bfa05c5b02902",
+    "bytes": 808913
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

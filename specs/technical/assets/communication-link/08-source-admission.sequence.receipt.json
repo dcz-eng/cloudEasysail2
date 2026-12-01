@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "sequence",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\08-source-admission.sequence.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\08-source-admission.sequence.html",
+  "specification": {
+    "sha256": "b9a491b00a49c973fd435dac994bb2014c1585a9b008fc9290ad11ec2658b384",
+    "bytes": 3031
+  },
+  "artifact": {
+    "sha256": "cadca5b7ef08cbc213175eb80ba20d7208e6ea968183d25c721f9b9d1e24b304",
+    "bytes": 804837
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

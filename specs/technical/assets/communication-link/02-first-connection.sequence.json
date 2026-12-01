@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "首次连接、上报与快照衔接",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1500,
+      740
+    ],
+    "column_fit": "spread"
+  },
+  "participants": [
+    {
+      "id": "vessel",
+      "type": "external",
+      "label": "船与载荷"
+    },
+    {
+      "id": "bridge",
+      "type": "backend",
+      "label": "EasySail"
+    },
+    {
+      "id": "broker",
+      "type": "messagebus",
+      "label": "Mosquitto"
+    },
+    {
+      "id": "cloud",
+      "type": "backend",
+      "label": "接入与领域"
+    },
+    {
+      "id": "store",
+      "type": "database",
+      "label": "PostgreSQL"
+    },
+    {
+      "id": "web",
+      "type": "frontend",
+      "label": "Web"
+    }
+  ],
+  "messages": [
+    {
+      "id": "connect-1",
+      "from": "bridge",
+      "to": "vessel",
+      "y": 170,
+      "label": "现场连接与协议握手",
+      "variant": "default",
+      "note": "预先登记船与来源绑定，不按自报SN开户"
+    },
+    {
+      "id": "connect-2",
+      "from": "vessel",
+      "to": "bridge",
+      "y": 206,
+      "label": "身份、心跳、观测",
+      "variant": "return"
+    },
+    {
+      "id": "connect-4",
+      "from": "bridge",
+      "to": "broker",
+      "y": 242,
+      "label": "TLS认证与MQTT CONNECT",
+      "variant": "security",
+      "note": "冻结身份与原观测时间；来源连接与船采集会话独立；配置来源连接遗嘱"
+    },
+    {
+      "id": "connect-5",
+      "from": "broker",
+      "to": "bridge",
+      "y": 278,
+      "label": "CONNACK：网络接入成功",
+      "variant": "return",
+      "note": "不代表业务已落库"
+    },
+    {
+      "id": "connect-6",
+      "from": "bridge",
+      "to": "broker",
+      "y": 314,
+      "label": "presence、能力、遥测",
+      "variant": "emphasis",
+      "note": "QoS 1为建议；时间和会话必须验证"
+    },
+    {
+      "id": "connect-7",
+      "from": "broker",
+      "to": "cloud",
+      "y": 350,
+      "label": "授权Topic上行",
+      "variant": "default",
+      "note": "校验身份、分船、去重，分别判断历史与当前资格"
+    },
+    {
+      "id": "connect-8",
+      "from": "cloud",
+      "to": "store",
+      "y": 386,
+      "label": "同事务持久化",
+      "variant": "emphasis",
+      "note": "样本、归属、latest、告警、待发送事件"
+    },
+    {
+      "id": "connect-9",
+      "from": "store",
+      "to": "cloud",
+      "y": 422,
+      "label": "COMMIT",
+      "variant": "return",
+      "note": "提交失败不发业务成功"
+    },
+    {
+      "id": "connect-10",
+      "from": "cloud",
+      "to": "broker",
+      "y": 458,
+      "label": "可选：提交收据",
+      "variant": "dashed",
+      "note": "仅采用收据分支时"
+    },
+    {
+      "id": "connect-11",
+      "from": "broker",
+      "to": "bridge",
+      "y": 494,
+      "label": "可选：队列提交确认",
+      "variant": "dashed",
+      "note": "只更新上报队列，不进入Task"
+    },
+    {
+      "id": "connect-12",
+      "from": "web",
+      "to": "cloud",
+      "y": 530,
+      "label": "获取快照",
+      "variant": "default"
+    },
+    {
+      "id": "connect-13",
+      "from": "cloud",
+      "to": "web",
+      "y": 566,
+      "label": "一致快照与水位W0",
+      "variant": "return"
+    },
+    {
+      "id": "connect-14",
+      "from": "web",
+      "to": "cloud",
+      "y": 602,
+      "label": "SSE：after=W0",
+      "variant": "default"
+    },
+    {
+      "id": "connect-15",
+      "from": "cloud",
+      "to": "web",
+      "y": 638,
+      "label": "W0之后的事务增量",
+      "variant": "emphasis"
+    }
+  ],
+  "cards": []
+}

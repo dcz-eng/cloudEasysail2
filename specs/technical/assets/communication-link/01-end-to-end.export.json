@@ -1,0 +1,9 @@
+{
+  "sourceHtml": "01-end-to-end.architecture.html",
+  "sourceHtmlSha256": "5285f9f5cb27a0617de2c282007c1acca0f43ca8e7ba0984e1aa20086451164c",
+  "svg": "01-end-to-end.svg",
+  "svgSha256": "79cebbaa0517738185f431d070a12852a0eb8e4daa2f8f1f0afb0117e7d5c0c6",
+  "bytes": 160323,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "canonicalStateClean": true
+}

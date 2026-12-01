@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "船舶通信状态转换条件（各行独立）",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1320,
+      640
+    ],
+    "column_fit": "spread",
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "participants": [
+    {
+      "id": "unknown",
+      "type": "backend",
+      "label": "未知"
+    },
+    {
+      "id": "online",
+      "type": "backend",
+      "label": "在线"
+    },
+    {
+      "id": "uncertain",
+      "type": "backend",
+      "label": "无法确认"
+    },
+    {
+      "id": "lost",
+      "type": "security",
+      "label": "失联"
+    }
+  ],
+  "messages": [
+    {
+      "id": "transition-1",
+      "from": "unknown",
+      "to": "online",
+      "y": 170,
+      "label": "新鲜船证据",
+      "variant": "emphasis"
+    },
+    {
+      "id": "transition-2",
+      "from": "online",
+      "to": "uncertain",
+      "y": 208,
+      "label": "证据到期且观察中断",
+      "variant": "dashed"
+    },
+    {
+      "id": "transition-3",
+      "from": "online",
+      "to": "lost",
+      "y": 246,
+      "label": "D01超时或可靠断链",
+      "variant": "security"
+    },
+    {
+      "id": "transition-4",
+      "from": "uncertain",
+      "to": "online",
+      "y": 284,
+      "label": "新会话有效证据",
+      "variant": "emphasis"
+    },
+    {
+      "id": "transition-5",
+      "from": "uncertain",
+      "to": "lost",
+      "y": 322,
+      "label": "观察恢复后D01成立",
+      "variant": "security"
+    },
+    {
+      "id": "transition-6",
+      "from": "lost",
+      "to": "online",
+      "y": 360,
+      "label": "新证据满足恢复",
+      "variant": "emphasis"
+    },
+    {
+      "id": "transition-7",
+      "from": "lost",
+      "to": "uncertain",
+      "y": 398,
+      "label": "当前无法继续确认",
+      "variant": "dashed"
+    },
+    {
+      "id": "transition-8",
+      "from": "online",
+      "to": "unknown",
+      "y": 436,
+      "label": "停用规则要求重建",
+      "variant": "dashed"
+    }
+  ],
+  "cards": []
+}

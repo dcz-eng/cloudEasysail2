@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Web快照、增量与断线重同步",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1500,
+      740
+    ],
+    "column_fit": "spread"
+  },
+  "participants": [
+    {
+      "id": "browser",
+      "type": "frontend",
+      "label": "浏览器"
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "REST与SSE"
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "权威主库"
+    }
+  ],
+  "messages": [
+    {
+      "id": "sync-1",
+      "from": "browser",
+      "to": "api",
+      "y": 170,
+      "label": "创建会话绑定订阅S",
+      "variant": "default",
+      "note": "范围由项目、选船、视野及图层决定"
+    },
+    {
+      "id": "sync-2",
+      "from": "browser",
+      "to": "api",
+      "y": 206,
+      "label": "读取S快照",
+      "variant": "default"
+    },
+    {
+      "id": "sync-3",
+      "from": "api",
+      "to": "db",
+      "y": 242,
+      "label": "REPEATABLE READ",
+      "variant": "emphasis",
+      "note": "同视图读取水位W、归属、状态、告警与统计"
+    },
+    {
+      "id": "sync-4",
+      "from": "db",
+      "to": "api",
+      "y": 278,
+      "label": "一致事实与W",
+      "variant": "return"
+    },
+    {
+      "id": "sync-5",
+      "from": "api",
+      "to": "browser",
+      "y": 314,
+      "label": "snapshot(W, epoch, scopeHash)",
+      "variant": "return"
+    },
+    {
+      "id": "sync-6",
+      "from": "api",
+      "to": "db",
+      "y": 350,
+      "label": "W+1等提交进入持久事件",
+      "variant": "dashed",
+      "note": "快照到开流期间的变更仍可回放"
+    },
+    {
+      "id": "sync-7",
+      "from": "browser",
+      "to": "api",
+      "y": 386,
+      "label": "SSE：after=W",
+      "variant": "default"
+    },
+    {
+      "id": "sync-8",
+      "from": "api",
+      "to": "db",
+      "y": 422,
+      "label": "顺序读取cursor > W",
+      "variant": "default"
+    },
+    {
+      "id": "sync-9",
+      "from": "api",
+      "to": "browser",
+      "y": 458,
+      "label": "事务增量与cursor",
+      "variant": "emphasis",
+      "note": "先完整应用，再刷新计数与选择"
+    },
+    {
+      "id": "sync-11",
+      "from": "browser",
+      "to": "api",
+      "y": 494,
+      "label": "重新建立SSE",
+      "variant": "default",
+      "note": "断链后保留成功应用水位；自动重连携带Last-Event-ID"
+    },
+    {
+      "id": "sync-12",
+      "from": "api",
+      "to": "browser",
+      "y": 530,
+      "label": "游标有效：重放后续增量",
+      "variant": "return",
+      "note": "delivery=replay；不冒充新告警"
+    },
+    {
+      "id": "sync-13",
+      "from": "api",
+      "to": "browser",
+      "y": 566,
+      "label": "游标失效：reset-required",
+      "variant": "dashed",
+      "note": "游标过期、世代改变、范围不符时不推进旧游标"
+    },
+    {
+      "id": "sync-14",
+      "from": "browser",
+      "to": "api",
+      "y": 602,
+      "label": "仅失效分支：重取快照/轨迹",
+      "variant": "default",
+      "note": "关闭旧流，建立新基线"
+    }
+  ],
+  "cards": []
+}

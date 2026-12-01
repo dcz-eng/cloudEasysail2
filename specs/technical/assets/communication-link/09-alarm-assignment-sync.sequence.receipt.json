@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "sequence",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\09-alarm-assignment-sync.sequence.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\communication-link\\09-alarm-assignment-sync.sequence.html",
+  "specification": {
+    "sha256": "5d5d3a9a5a2e28eee54a401838898ff7113fc51e455c83b35f128dca9482edad",
+    "bytes": 2574
+  },
+  "artifact": {
+    "sha256": "41efa7a17fce74c3317013c3d1978e0336fd33aba3830b396f0b586d1d9e9931",
+    "bytes": 804268
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

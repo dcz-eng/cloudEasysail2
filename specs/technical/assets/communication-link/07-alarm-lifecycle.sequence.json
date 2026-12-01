@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "四类告警状态转换条件（各行独立）",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1320,
+      640
+    ],
+    "column_fit": "spread",
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "participants": [
+    {
+      "id": "undetermined",
+      "type": "backend",
+      "label": "依据未定"
+    },
+    {
+      "id": "normal",
+      "type": "backend",
+      "label": "正常"
+    },
+    {
+      "id": "raising",
+      "type": "backend",
+      "label": "待触发"
+    },
+    {
+      "id": "active",
+      "type": "backend",
+      "label": "持续异常"
+    },
+    {
+      "id": "recovering",
+      "type": "backend",
+      "label": "待恢复"
+    },
+    {
+      "id": "recovered",
+      "type": "backend",
+      "label": "已恢复"
+    }
+  ],
+  "messages": [
+    {
+      "id": "transition-1",
+      "from": "undetermined",
+      "to": "normal",
+      "y": 170,
+      "label": "可信正常证据",
+      "variant": "default"
+    },
+    {
+      "id": "transition-2",
+      "from": "undetermined",
+      "to": "raising",
+      "y": 208,
+      "label": "首次即异常且规则适用",
+      "variant": "emphasis"
+    },
+    {
+      "id": "transition-3",
+      "from": "normal",
+      "to": "raising",
+      "y": 246,
+      "label": "触发谓词首次成立",
+      "variant": "emphasis"
+    },
+    {
+      "id": "transition-4",
+      "from": "raising",
+      "to": "active",
+      "y": 284,
+      "label": "触发持续条件达到",
+      "variant": "security"
+    },
+    {
+      "id": "transition-5",
+      "from": "raising",
+      "to": "normal",
+      "y": 322,
+      "label": "触发被新证据打断",
+      "variant": "dashed"
+    },
+    {
+      "id": "transition-7",
+      "from": "active",
+      "to": "recovering",
+      "y": 360,
+      "label": "新证据满足恢复",
+      "variant": "emphasis",
+      "note": "持续或暂无法确认时仍保持Active与原alarmId"
+    },
+    {
+      "id": "transition-8",
+      "from": "recovering",
+      "to": "active",
+      "y": 398,
+      "label": "恢复不足或新异常",
+      "variant": "security"
+    },
+    {
+      "id": "transition-9",
+      "from": "recovering",
+      "to": "recovered",
+      "y": 436,
+      "label": "恢复持续条件达到",
+      "variant": "emphasis"
+    },
+    {
+      "id": "transition-10",
+      "from": "recovered",
+      "to": "raising",
+      "y": 474,
+      "label": "再次发生：准备新ID",
+      "variant": "dashed"
+    }
+  ],
+  "cards": []
+}

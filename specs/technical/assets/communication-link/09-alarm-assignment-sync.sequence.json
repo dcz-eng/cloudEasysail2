@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "跨项目调配：已有活动告警的原子同步",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1500,
+      720
+    ],
+    "column_fit": "spread"
+  },
+  "participants": [
+    {
+      "id": "admin",
+      "type": "frontend",
+      "label": "管理页面"
+    },
+    {
+      "id": "domain",
+      "type": "backend",
+      "label": "领域服务"
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "PostgreSQL"
+    },
+    {
+      "id": "stream",
+      "type": "backend",
+      "label": "SSE投递"
+    },
+    {
+      "id": "old",
+      "type": "frontend",
+      "label": "A范围页面"
+    },
+    {
+      "id": "new",
+      "type": "frontend",
+      "label": "B范围页面"
+    }
+  ],
+  "messages": [
+    {
+      "id": "fix-09-step-1",
+      "from": "admin",
+      "to": "domain",
+      "label": "V从A调至B：校验归属版本",
+      "variant": "default",
+      "y": 170
+    },
+    {
+      "id": "fix-09-step-2",
+      "from": "domain",
+      "to": "db",
+      "label": "同事务：归属、统计、投影事件",
+      "variant": "emphasis",
+      "y": 206
+    },
+    {
+      "id": "fix-09-step-3",
+      "from": "db",
+      "to": "domain",
+      "label": "COMMIT：事务水位W",
+      "variant": "return",
+      "y": 242
+    },
+    {
+      "id": "fix-09-step-4",
+      "from": "stream",
+      "to": "db",
+      "label": "顺序读取已提交事件",
+      "variant": "default",
+      "y": 278
+    },
+    {
+      "id": "fix-09-step-5",
+      "from": "db",
+      "to": "stream",
+      "label": "transaction(W)含G完整DTO",
+      "variant": "return",
+      "y": 314
+    },
+    {
+      "id": "fix-09-step-6",
+      "from": "stream",
+      "to": "old",
+      "label": "移出V与G：不是恢复",
+      "variant": "default",
+      "y": 350
+    },
+    {
+      "id": "fix-09-step-7",
+      "from": "stream",
+      "to": "new",
+      "label": "移入V及G：不是raised",
+      "variant": "emphasis",
+      "y": 386
+    },
+    {
+      "id": "fix-09-step-8",
+      "from": "domain",
+      "to": "admin",
+      "label": "保存成功及commitCursor=W",
+      "variant": "return",
+      "y": 422
+    },
+    {
+      "id": "fix-09-step-9",
+      "from": "stream",
+      "to": "new",
+      "label": "断线可重放；超窗口重取快照",
+      "variant": "dashed",
+      "y": 458
+    }
+  ],
+  "cards": []
+}
