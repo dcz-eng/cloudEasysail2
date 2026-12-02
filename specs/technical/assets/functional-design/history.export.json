@@ -1,0 +1,68 @@
+{
+  "sourceHtml": "history.sequence.html",
+  "sourceHtmlSha256": "881823a69fa962690f3b085f7746926c6f0ae450cf6df63a78d34d58345ea734",
+  "svg": "history.svg",
+  "svgSha256": "b67d789940af691aeeda1f3085c3ce69af833c7253766d931a7ea97ec10fca24",
+  "bytes": 144602,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "standalone": [
+    {
+      "theme": "light",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "screenshot": "history.standalone.light.png",
+      "metrics": {
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1000,
+        "resolvedTheme": "",
+        "readerWidth": 0,
+        "diagramWidth": 0,
+        "viewBoxWidth": 0,
+        "minimumProjectedNodeTextPx": null,
+        "minimumProjectedNodeText": null,
+        "minimumProjectedNodeTextDetail": null,
+        "hasLegend": false,
+        "hasNavigationDock": false,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": null,
+        "viewerChromeRequiredGap": null,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false
+      }
+    },
+    {
+      "theme": "dark",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "screenshot": "history.standalone.dark.png",
+      "metrics": {
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1000,
+        "resolvedTheme": "",
+        "readerWidth": 0,
+        "diagramWidth": 0,
+        "viewBoxWidth": 0,
+        "minimumProjectedNodeTextPx": null,
+        "minimumProjectedNodeText": null,
+        "minimumProjectedNodeTextDetail": null,
+        "hasLegend": false,
+        "hasNavigationDock": false,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": null,
+        "viewerChromeRequiredGap": null,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false
+      }
+    }
+  ]
+}

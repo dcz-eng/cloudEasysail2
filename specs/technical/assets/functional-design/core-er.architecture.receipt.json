@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\functional-design\\core-er.architecture.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\functional-design\\core-er.architecture.html",
+  "specification": {
+    "sha256": "6b7e42dcd06f6f0231b847674f50fe92b185fbada4c7738b2f22cf83f4755257",
+    "bytes": 2957
+  },
+  "artifact": {
+    "sha256": "790c5c8d486686dd9bd156390f85032a8b44987ef01eed0d3bf6ecc35edde03e",
+    "bytes": 801658
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

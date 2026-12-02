@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "sequence",
+  "input": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\functional-design\\history.sequence.json",
+  "output": "D:\\code\\cloudEasysail1.2\\specs\\technical\\assets\\functional-design\\history.sequence.html",
+  "specification": {
+    "sha256": "b7b7195263b04953b05129979faef1e496391c28f5fd75f8a76a2a47f2e88242",
+    "bytes": 1927
+  },
+  "artifact": {
+    "sha256": "881823a69fa962690f3b085f7746926c6f0ae450cf6df63a78d34d58345ea734",
+    "bytes": 801054
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  }
+}

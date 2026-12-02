@@ -1,0 +1,68 @@
+{
+  "sourceHtml": "registration.sequence.html",
+  "sourceHtmlSha256": "d830cbf62f80dd8df485db99b11e7e9f03b1954758f4824439a8c0c4cab97f1f",
+  "svg": "registration.svg",
+  "svgSha256": "707d3bce67c5f0436db7f8d425f3030901ab2d45853ada8c99dd5e4ccab3e8ca",
+  "bytes": 144495,
+  "exportMethod": "Archify.exportMenu.run(svg)",
+  "standalone": [
+    {
+      "theme": "light",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "screenshot": "registration.standalone.light.png",
+      "metrics": {
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1000,
+        "resolvedTheme": "",
+        "readerWidth": 0,
+        "diagramWidth": 0,
+        "viewBoxWidth": 0,
+        "minimumProjectedNodeTextPx": null,
+        "minimumProjectedNodeText": null,
+        "minimumProjectedNodeTextDetail": null,
+        "hasLegend": false,
+        "hasNavigationDock": false,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": null,
+        "viewerChromeRequiredGap": null,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false
+      }
+    },
+    {
+      "theme": "dark",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "screenshot": "registration.standalone.dark.png",
+      "metrics": {
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1000,
+        "resolvedTheme": "",
+        "readerWidth": 0,
+        "diagramWidth": 0,
+        "viewBoxWidth": 0,
+        "minimumProjectedNodeTextPx": null,
+        "minimumProjectedNodeText": null,
+        "minimumProjectedNodeTextDetail": null,
+        "hasLegend": false,
+        "hasNavigationDock": false,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": null,
+        "viewerChromeRequiredGap": null,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false
+      }
+    }
+  ]
+}

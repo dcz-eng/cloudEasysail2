@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-01",
+  "head": "1cdcfa924d603c2ca5e6531a2023fd0c0ef808cc",
+  "documentLines": 538,
+  "sections": 13,
+  "links": [
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "../prd.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "../ux-design.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "../acceptance-criteria.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "02-架构基线决策.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "03-通信与数据链路设计.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "01-开源项目与技术架构调研.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "architecture-review/04-red-team.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "architecture-review/05-integration-review.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "architecture-review/06-cross-examination.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "architecture-review/07-final-statements.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/functional-design/diagram-checks.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/functional-design/core-er.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/functional-design/registration.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/communication-link/09-alarm-assignment-sync.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/communication-link/06-web-sync.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/communication-link/05-cloud-pipeline.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/communication-link/04-field-trust.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/communication-link/03-boat-connectivity.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/communication-link/07-alarm-lifecycle.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/functional-design/history.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\04-功能模块技术设计.md",
+      "target": "assets/functional-design/diagram-checks.md",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "document-checks.json",
+      "exists": false
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "core-er.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "core-er.architecture.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "core-er.architecture.html",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "core-er.architecture.receipt.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "core-er.export.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "registration.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "registration.sequence.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "registration.sequence.html",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "registration.sequence.receipt.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "registration.export.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "history.svg",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "history.sequence.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "history.sequence.html",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "history.sequence.receipt.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "history.export.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "core-er.architecture.visual-check.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "registration.sequence.visual-check.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "history.sequence.visual-check.json",
+      "exists": true
+    },
+    {
+      "file": "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "target": "../communication-link/diagram-checks.md",
+      "exists": true
+    }
+  ],
+  "svgReferences": [
+    {
+      "path": "assets/functional-design/core-er.svg",
+      "sha256": "e8d4e2bcb423ff3b94cf3e27fa8689c2dbe825af21ed764d42eb2bcb3d29e8c4",
+      "xmlValid": true
+    },
+    {
+      "path": "assets/functional-design/registration.svg",
+      "sha256": "707d3bce67c5f0436db7f8d425f3030901ab2d45853ada8c99dd5e4ccab3e8ca",
+      "xmlValid": true
+    },
+    {
+      "path": "assets/communication-link/09-alarm-assignment-sync.svg",
+      "sha256": "ff537e9e315e7906e070c826a1b04e1239e590a97535b35754e1e80d8cbcb90d",
+      "xmlValid": true
+    },
+    {
+      "path": "assets/communication-link/06-web-sync.svg",
+      "sha256": "d55232e4363973a2bd437162f0a59be2470c43891439a201872c837deae12bf9",
+      "xmlValid": true
+    },
+    {
+      "path": "assets/communication-link/05-cloud-pipeline.svg",
+      "sha256": "b6df1eb2ef97d41ff8bd854bef07982de7c38e68886cbf9048400b7ab57ae444",
+      "xmlValid": true
+    },
+    {
+      "path": "assets/communication-link/04-field-trust.svg",
+      "sha256": "9295c12c272b2ac841a59cd1404ad56565e0173c5bf9abd1953e19cfa4c46383",
+      "xmlValid": true
+    },
+    {
+      "path": "assets/communication-link/03-boat-connectivity.svg",
+      "sha256": "ca21d1b68304f20a4aa4d56e1dc9eea1962b9b1edb420d08a7b3fbb6acda4d6c",
+      "xmlValid": true
+    },
+    {
+      "path": "assets/communication-link/07-alarm-lifecycle.svg",
+      "sha256": "e95ae166d64118a447478be575ca3b28d330b37cf31810c282919e77d67f48b5",
+      "xmlValid": true
+    },
+    {
+      "path": "assets/functional-design/history.svg",
+      "sha256": "b67d789940af691aeeda1f3085c3ce69af833c7253766d931a7ea97ec10fca24",
+      "xmlValid": true
+    }
+  ],
+  "inputBaselines": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "1b7b7eb41f0f42406ec6d8cfe0813d3339fcf0130df3a70e44001ed0c2bad32c"
+    },
+    {
+      "path": "specs\\prd.md",
+      "sha256": "d030c6cb1d28f097b670429a60920be331c28fa83150bdedbeec5d4ead13938f"
+    },
+    {
+      "path": "specs\\ux-design.md",
+      "sha256": "ac224ed458d4e5d1d1c07ad201838800922fc5c630893ba56543449d53429dbb"
+    },
+    {
+      "path": "specs\\acceptance-criteria.md",
+      "sha256": "20c4f79622d0570c7c44e90cecb2312f719e87ea1473b7cbcb494d93d9c6e766"
+    },
+    {
+      "path": "specs\\technical\\01-开源项目与技术架构调研.md",
+      "sha256": "c3fcfa8df19b2147cbcae486f08414a68d25012fec6d056919a3c3c8bf90160a"
+    },
+    {
+      "path": "specs\\technical\\02-架构基线决策.md",
+      "sha256": "393e3a190dcec38c17a5657f43dfca8f34647dc49f4b1fb9129bd9bcb049c51d"
+    },
+    {
+      "path": "specs\\technical\\03-通信与数据链路设计.md",
+      "sha256": "f23724345eb603ffa506100b12d217bf15bad401a869032ff933cebfc44145ec"
+    },
+    {
+      "path": "specs\\technical\\architecture-review\\01-position-A.md",
+      "sha256": "3758aab481ee028cb3f637d8473e3644143cedcbd360faac9f23ec7f253c53f4"
+    },
+    {
+      "path": "specs\\technical\\architecture-review\\02-position-B.md",
+      "sha256": "85cf5896c1b2e546032649fbde4764d676db9344854bb99aaa4321be0de8a2e6"
+    },
+    {
+      "path": "specs\\technical\\architecture-review\\04-red-team.md",
+      "sha256": "d905c4b6d75d4c692eb7c0cd4deade91073bd6f1e590a9af1540d7677bdafd05"
+    },
+    {
+      "path": "specs\\technical\\architecture-review\\05-integration-review.md",
+      "sha256": "85ba73d4b06d540b594559bea2663123b5aed15b6d5d97d610e710cd3e675f43"
+    },
+    {
+      "path": "specs\\technical\\architecture-review\\06-cross-examination.md",
+      "sha256": "d4f85abb2f69fdde5d2c3daaae00086dd7828dcaa0c4c41ab21bf8a63622e49f"
+    },
+    {
+      "path": "specs\\technical\\architecture-review\\07-final-statements.md",
+      "sha256": "82403e224a3766b43d71c32f613b196514e5d0e68a4adcd6b81187ba915e1219"
+    }
+  ],
+  "errors": [],
+  "scope": "documentation and diagrams only; no product tests or PoC executed",
+  "whitespaceIssues": [],
+  "documentSha256": "65ec6d938567f224f79fefcd7de2e6ed7d1678655810b7ac077d260974d49c82",
+  "finalStatus": "passed",
+  "reviewRevisionChecks": {
+    "date": "2026-12-02",
+    "status": "passed",
+    "documentSha256": "0c4b60c1f96f5d1da3340e4e322334e9bcc2906b12c77c8ebd286a15afc382d8",
+    "documentLines": 590,
+    "relativeLinkCount": 41,
+    "scenarios": [
+      "R1-01",
+      "R1-02",
+      "R2-01",
+      "R2-02",
+      "R3-01",
+      "R3-02",
+      "R4-01",
+      "R4-02",
+      "R5-01",
+      "R5-02"
+    ],
+    "baselineUnchanged": true,
+    "diagramBytesUnchanged": true,
+    "browserCheck": "not rerun; inherited same-byte evidence",
+    "visualReview": "not rerun; inherited same-byte evidence",
+    "errors": [],
+    "scope": "documentation only; no business tests or PoC",
+    "changedFiles": [
+      "specs\\technical\\04-功能模块技术设计.md",
+      "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "specs\\technical\\assets\\functional-design\\document-checks.json"
+    ]
+  },
+  "p2BoundaryChecks": {
+    "date": "2026-12-02",
+    "version": "v0.3",
+    "status": "passed",
+    "documentSha256": "796f5c84ffc49f75aaf5fc9261743cee27a0d615859cae6eac4d7c477b180f21",
+    "relativeLinks": 41,
+    "reviewScenarios": [
+      "R1-01",
+      "R1-02",
+      "R2-01",
+      "R2-02",
+      "R3-01",
+      "R3-02",
+      "R4-01",
+      "R4-02",
+      "R5-01",
+      "R5-02",
+      "R3-03",
+      "R3-04",
+      "R4-03",
+      "R4-04"
+    ],
+    "baselineUnchanged": true,
+    "diagramBytesUnchanged": true,
+    "browserCheck": "not rerun; same-byte evidence retained",
+    "visualCheck": "not rerun; existing review retained",
+    "changedFiles": [
+      "specs\\technical\\04-功能模块技术设计.md",
+      "specs\\technical\\assets\\functional-design\\diagram-checks.md",
+      "specs\\technical\\assets\\functional-design\\document-checks.json"
+    ],
+    "errors": [],
+    "businessTestsAndPoC": "not executed"
+  }
+}

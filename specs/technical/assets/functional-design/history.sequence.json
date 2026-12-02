@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "F7 历史分页与修订",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "column_fit": "spread",
+    "viewBox": [
+      1500,
+      740
+    ]
+  },
+  "participants": [
+    {
+      "id": "web",
+      "type": "frontend",
+      "label": "React 页面"
+    },
+    {
+      "id": "app",
+      "type": "backend",
+      "label": "领域服务"
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "PostgreSQL"
+    },
+    {
+      "id": "stream",
+      "type": "backend",
+      "label": "SSE 投递"
+    }
+  ],
+  "messages": [
+    {
+      "from": "web",
+      "to": "app",
+      "y": 180,
+      "label": "按项目、船与时间查询",
+      "variant": "default"
+    },
+    {
+      "from": "app",
+      "to": "db",
+      "y": 240,
+      "label": "一致读取保留边界与修订水位",
+      "variant": "emphasis"
+    },
+    {
+      "from": "db",
+      "to": "app",
+      "y": 300,
+      "label": "返回分段点与缺口",
+      "variant": "return"
+    },
+    {
+      "from": "app",
+      "to": "web",
+      "y": 360,
+      "label": "返回 revision 和绑定查询的游标",
+      "variant": "return"
+    },
+    {
+      "from": "web",
+      "to": "app",
+      "y": 420,
+      "label": "继续分页并携带 revision",
+      "variant": "default"
+    },
+    {
+      "from": "app",
+      "to": "db",
+      "y": 480,
+      "label": "检查范围修订是否变化",
+      "variant": "default"
+    },
+    {
+      "from": "app",
+      "to": "web",
+      "y": 540,
+      "label": "未变：下一页；变化：409 重新查询",
+      "variant": "return"
+    },
+    {
+      "from": "stream",
+      "to": "web",
+      "y": 600,
+      "label": "实时失效事件只标记历史需刷新",
+      "variant": "dashed"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "核心实体关系与历史上下文",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1320,
+      650
+    ]
+  },
+  "components": [
+    {
+      "id": "project",
+      "type": "database",
+      "label": "project",
+      "sublabel": "PK project_id",
+      "pos": [
+        70,
+        120
+      ],
+      "size": [
+        290,
+        94
+      ]
+    },
+    {
+      "id": "assignment",
+      "type": "database",
+      "label": "assignment_interval",
+      "sublabel": "PK assignment_id / FK project_id?",
+      "pos": [
+        500,
+        120
+      ],
+      "size": [
+        290,
+        94
+      ]
+    },
+    {
+      "id": "boat",
+      "type": "database",
+      "label": "boat",
+      "sublabel": "PK boat_id / current_assignment_id",
+      "pos": [
+        930,
+        120
+      ],
+      "size": [
+        290,
+        94
+      ]
+    },
+    {
+      "id": "track",
+      "type": "database",
+      "label": "track_point",
+      "sublabel": "FK assignment_id / boat_id",
+      "pos": [
+        70,
+        390
+      ],
+      "size": [
+        290,
+        94
+      ]
+    },
+    {
+      "id": "route",
+      "type": "database",
+      "label": "route_assignment",
+      "sublabel": "FK assignment_id / context_version",
+      "pos": [
+        500,
+        390
+      ],
+      "size": [
+        290,
+        94
+      ]
+    },
+    {
+      "id": "alarm",
+      "type": "database",
+      "label": "alarm_occurrence",
+      "sublabel": "FK assignment_id / boat_id",
+      "pos": [
+        930,
+        390
+      ],
+      "size": [
+        290,
+        94
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "project",
+      "to": "assignment",
+      "label": "0..1 项目 : N 区间"
+    },
+    {
+      "from": "assignment",
+      "to": "boat",
+      "label": "N 区间 : 1 船"
+    },
+    {
+      "from": "assignment",
+      "to": "track",
+      "label": "1 区间 : N 轨迹点"
+    },
+    {
+      "from": "assignment",
+      "to": "route",
+      "label": "1 区间 : N 计划上下文",
+      "labelAt": [
+        645,
+        290
+      ]
+    },
+    {
+      "from": "boat",
+      "to": "alarm",
+      "label": "1 船 : N 实例",
+      "labelAt": [
+        1075,
+        290
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "发生时归属",
+      "items": [
+        "轨迹点、计划上下文与告警首次归属引用不可变区间",
+        "alarm.assignment_id 同样引用区间；详见正文外键表"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "当前投影",
+      "items": [
+        "持续告警按船当前归属展示，不复制实例",
+        "来源绑定、版本与事件等支撑实体见正文表格"
+      ]
+    }
+  ]
+}
